@@ -6,30 +6,27 @@
 web
 
 ## Stack
-User approved migration from Vite/React to Next.js, TypeScript and Tailwind. Server-side GitHub caching; accessible native or Radix primitives.
+Next.js App Router, TypeScript, plain CSS and a small WebGL 2 engine without libraries.
 
 ## Users
-Visitors exploring Psymariux's development work, potential collaborators and recruiters (audience inferred from portfolio purpose).
+People who may hire PsyMariux or commission work: recruiters, team leads, clients. They arrive with little time, on a phone as often as on a desktop.
 
 ## Product Purpose
-An interactive personal developer portfolio that lets visitors explore real projects and current public development activity.
+The professional portfolio of PsyMariux. It shows three real projects (Lodatium, PsyStream, Psytify), says what PsyMariux can build, and leads to one action: writing a message.
 
 ## Capabilities and Constraints
-Projects are chests, skills are inventory/crafting items, active work is a furnace, GitHub activity is a redstone terminal, and contact is a book. Desktop objects navigate the environment; mobile objects remain individually usable. Commits are first-class, aggregated across relevant repositories. GitHub data refreshes server-side. Only public repositories and public activity may ship. Never fabricate metrics, timelines, technologies or deployment links. Optional GITHUB_TOKEN stays exclusively server-side. Repository feature selection is configurable.
+- Only facts that can be checked in the code, the documentation or the public GitHub profile. Never invent metrics, employers, clients or testimonials.
+- The logos are the official ones of the three projects. The city of contributions is drawn from live data.
+- The character is the Minecraft skin PsyMariux really uses. No Mojang textures or logos: every world is drawn in code, and the footer carries the disclaimer Mojang asks for.
+- GitHub's mark stays white or black, unchanged and without effects, and only links to the profile.
+- Lodatium started from Pumpkin and is pre-release, and the page says so.
+- PsyStream's source is private: the page describes how it is built and carries no link and no captured content.
+- GitHub data refreshes every 30 minutes, with a committed snapshot as fallback.
+- The contact form sends an email to info@psymariux.dev through Resend and needs `RESEND_API_KEY`. Without it the page opens the finished letter in the visitor's own mail program.
+- The page sets no cookies, stores nothing in the browser and loads nothing from others, so it needs no consent banner. `/privacy` describes what the code really does: change it together with the contact route or the hosting. Name and address are in `config/portfolio.ts`.
 
 ## Brand Commitments
-Personal identity is Psymariux. GitHub handle and canonical data source is psymariux. The former nohint404 login is recognized only for historical authorship, never repository ownership. Use PsyMariux's actual current blue/cyan Minecraft skin, verified through the public Mojang profile matching the supplied NameMC page. The skin is stored locally and mapped onto classic Minecraft proportions, including outer layers. Cozy stone/wood workshop, cyan identity, warm furnace light and sparse Italian tricolor. The original-art-only direction was superseded by the user's explicit request for authentic vanilla Minecraft objects and textures, alongside the personal skin. Use locally stored Java 1.21.4 assets with provenance and Mojang/Microsoft ownership notices, not approximate voxel stand-ins. No unrelated game art, glassmorphism, autoplay sound or generic SaaS components. Object clicks trigger automatic character/camera approach and chest opening before the project dialog; no WASD movement. The skippable entry lasts 1.5 seconds when the room is ready; scroll chapters use bounded pixel fades. Narrow RetroUI Bubble and Pixelact Button adaptations retain their upstream licenses. Pixelify titles and user-selected readable pixel body typography (Departure Mono), preserving all existing text. The portrait belongs centred above the greeting, not in the top-left header. The Get in touch surface is a stepped paper book with a pixel CTA; SVGs must preserve square aspect ratios. The room must not flicker at rest or have intersecting structural blocks. Walking uses Minecraft-style rigid limb phases; all card/list chest sprites stay closed until clicked and open before their details. Meet the developer adds a Chidori charge held in the character's hand before its card; audio uses the user-supplied https://www.youtube.com/watch?v=gDry8teIoJE clip only with sound enabled, running to its natural end even after the card opens. Hand seals play a CC0 swish triplet with provenance. Reduced motion and failed WebGL skip visual waits. Custom desktop pixel cursor requested. A vanilla room jukebox and collapsible lower-right pixel side panel offer the user-selected C418 tracks Sweden and Moog City as local MP3s (no iframe), alternating after completion with manual disc selection. The jukebox is not in the shelf row. Tapping the displayed disc inserts it and plays, or pauses with the disc still inserted. Eject stops and unloads the recording with upward disc motion; a native lateral slider sets volume in 5% steps. Both the side player and physical room block reflect the inserted record. Effects enable on the first trusted click/keyboard gesture; music remains manual, starts at 20%, and pauses on hidden tabs or the dream without automatic resumption. Music copyrights remain separate from the project code license; provenance does not establish redistribution permission.
-
-## Evidence on Hand
-Public GitHub: https://github.com/psymariux. Existing source describes game/backend development. Existing contact backend at api/contact.js must be inspected before reuse. Personal skin reference: https://namemc.com/profile/PsyMariux.1; verify current texture against Mojang, then store locally with provenance. No verified employment history or testimonials; do not invent them.
-
-## Sandbox Controls
-The separate 2D sandbox uses WASD/arrows, Shift sprint, Space jump, E/I inventory and Escape pause. A nine-tool hotbar supports number keys, wheel and touch selection; primary pointer uses the selected tool and secondary pointer interacts or places. Touch controls include directional movement and held sprint. Inventory contains material/jutsu selection, recipes, maps and missions. Pause offers resume, controls, sound and save/return. Local menus freeze simulation and visual time; blur/hidden tabs pause without automatic resumption. In online worlds, menus stop only that player's controls; friends keep playing. Trail pavers and kiln bricks are craftable and recoverable. Three one-time frontier missions supplement village quests. Validated existing saves retain progress and default the new fields.
-
-## Minecraft Inventory and Online Worlds
-The sandbox remains 2D. Its interface uses recognizable gray Minecraft bevels, recessed slots, locally bundled vanilla Java 1.21.4 item sprites/model renders, visible stack quantities, recipe ingredients/output and an icon hotbar, rather than generic menu cards. Individual inventories and validated local saves remain intact.
-
-Private invitation worlds support eight concurrent players, including the creator, with survival/creative chosen at creation. Shared building/terrain and individual progression persist in server-only Redis; the local world stays separate. Vercel's beta native WebSockets and Fluid Compute carry realtime state. Actions are authoritative, validated and serialized with Redis compare-and-swap; reconnection restores the same player without automatically restarting held controls. Redis credentials must never be public. No service or paid plan may be activated without approval; deployment activation requires connecting an appropriate persistent Redis database. Local exports are backups of shared terrain and the exporting player's inventory, not full online room identity backups. Player credentials are browser-local, not Mojang account authentication; provider durability and usage quotas remain explicit constraints.
+The name is PsyMariux; the GitHub handle is psymariux. Site copy is English, first person, plain. Few words, the colours of his skin, strong movement. The reference is fraa2a.dev, for its spirit and not to be copied. Rejected before: a page of abstract 3D blocks, studio photographs, rendered models, a plain text page that was too dull, and orange as the only accent.
 
 ## Accessibility & Inclusion
-World objects must be labeled keyboard-focusable controls. Reduced motion, readable contrast, usable mobile layouts and accessible dialogs are required.
+Text contrast is at least 4.5:1, or 3:1 for large text. Everything is readable without JavaScript and without motion.

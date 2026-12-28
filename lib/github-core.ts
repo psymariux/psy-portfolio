@@ -132,7 +132,9 @@ export async function buildPortfolio(api: Api, now = new Date()): Promise<Portfo
     const latestCommit = commits.items[0] || await optional("latest commit", () => getLatestCommit(api, r), undefined);
     // With an authenticated API client, visibility can change during collection. Recheck
     // before serializing so newly private repository contents never reach the portfolio.
-    const visibility = await api<RawRepository>(`/repos/${r.full_name}`).catch(() => null);
+    // A repository leaves the page only when GitHub says it is gone or private. A rate limit
+    // must fail the whole refresh instead, so the last complete data stays up.
+    const visibility = await api<RawRepository>(`/repos/${r.full_name}`).catch(error => { if (/\b404\b/.test(String(error))) return null; throw error; });
     if (!visibility || !isPublicOwned(visibility)) continue;
     projects.push({ latestCommit, name: r.name, description: r.description, url: r.html_url, homepage: safeUrl(r.homepage), language: r.language, languages, topics: r.topics || [], stars: r.stargazers_count, forks: r.forks_count, created: r.created_at, updated: r.updated_at, pushed: r.pushed_at, branch: r.default_branch, size: r.size, fork: r.fork, readme, technologies, commits: commits.items, pullRequests: prs.items, releases: normalizePublicReleases(releases), openIssues: r.open_issues_count, activityTruncated: commits.truncated || prs.truncated, unavailable });
     if (unavailable.length) warnings.push(`${r.name}: ${unavailable.join(", ")} unavailable`);

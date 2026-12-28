@@ -11,3 +11,8 @@ export function validateContact(value: unknown): { name: string; email: string; 
   if (!name || name.length > 100 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 254 || message.length < 10 || message.length > 1800) return null;
   return { name, email, message, website: typeof data.website === "string" ? data.website : "" };
 }
+
+/** Subject and body of a letter, for the server and for the visitor's own mail program. */
+export function letter({ name, email, message }: { name: string; email: string; message: string }) {
+  return { subject: `Portfolio: a letter from ${name.replace(/\s+/g, " ")}`, text: `${message}\n\n${name}\n${email}` };
+}
