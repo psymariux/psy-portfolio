@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { getRepositories, getFeaturedProjects, getRecentCommits, getPullRequests, getRecentActivity, buildPortfolio, normalizePublicReleases, meaningfulCommit, safeUrl, summarizeReadme, type Api, type Project, type PortfolioData } from "../lib/github-core.ts";
-import { isAllowedOrigin, validateContact } from "../lib/contact.ts";
+import { isAllowedOrigin, letter, validateContact } from "../lib/contact.ts";
 import { githubHandle, githubProfileUrl, isDeveloperAuthor } from "../config/portfolio.ts";
 
 const repository = (name = "example", extra = {}) => ({ name, full_name: `${githubHandle}/${name}`, private: false, visibility: "public", archived: false, fork: false, owner: { login: githubHandle }, language: "Rust", pushed_at: "2026-09-01T00:00:00Z", default_branch: "main", ...extra });
@@ -78,4 +78,20 @@ test("contact input validation rejects unsafe sizes and types", () => {
   assert.equal(validateContact({ name: "A", email: "invalid", message: "A valid message." }), null);
   assert.equal(validateContact({ name: "A", email: "a@b.com", message: "x".repeat(1801) }), null);
   assert.deepEqual(validateContact({ name: " A ", email: "a@b.com", message: "A valid message." }), { name: "A", email: "a@b.com", message: "A valid message.", website: "" });
+});
+
+test("a rate limit fails the refresh instead of silently dropping projects; a missing repository is only left out", async () => {
+  const build = (status: number) => buildPortfolio(async <T>(path: string): Promise<T> => {
+    if (path.startsWith("/users/") && path.includes("/repos")) return [repository("kept"), repository("lost")] as T;
+    if (path === `/repos/${githubHandle}/kept`) return repository("kept") as T;
+    throw new Error(`GitHub ${path === `/repos/${githubHandle}/lost` ? status : 500}`);
+  });
+  await assert.rejects(build(403), /403/);
+  assert.deepEqual((await build(404)).projects.map(p => p.name), ["kept"]);
+});
+
+test("a letter becomes an email whose subject stays on one line", () => {
+  const { subject, text } = letter({ name: "Ada\nBcc: x", email: "ada@example.com", message: "Hello there." });
+  assert.equal(subject, "Portfolio: a letter from Ada Bcc: x");
+  assert.equal(text, "Hello there.\n\nAda\nBcc: x\nada@example.com");
 });

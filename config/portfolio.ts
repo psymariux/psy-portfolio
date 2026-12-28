@@ -7,3 +7,8 @@ export const featuredRepos = ["PsyStream", "Icarus-Launcher", "spotatui"];
 export const activityWindowDays = 45;
 export const maxCommitsPerRepository = 200;
 export const maxPullRequestsPerRepository = 200;
+
+/** Where the letters arrive, and where people can write about their data (GDPR, article 13). */
+export const contactEmail = "info@psymariux.dev";
+/** Who answers for the personal data that reach this site. The law wants a real name here. */
+export const controllerName = "PsyMariux";
