@@ -134,12 +134,948 @@
     {
       "latestCommit": {
         "kind": "commit",
-        "repository": "Lodatium",
-        "sha": "f46e6ca9fe269276ba680b3452df5b927726a3f9",
-        "message": "perf(data): decode structure templates and jigsaw metadata on first use",
+        "repository": "Psytify",
+        "sha": "548bcc7e0cc6cf5d19743874e2626745c3b239f1",
+        "message": "feat!: Meridiana desktop redesign, Spotify library, Kaki logo, press sound; release 1.0.0 (#94)\n\nSee the 1.0.0 section of CHANGELOG.md.",
         "author": "psymariux",
-        "date": "2026-12-27T19:05:17Z",
-        "url": "https://github.com/psymariux/Lodatium/commit/f46e6ca9fe269276ba680b3452df5b927726a3f9",
+        "date": "2026-12-29T22:18:51Z",
+        "url": "https://github.com/psymariux/Psytify/commit/548bcc7e0cc6cf5d19743874e2626745c3b239f1",
+        "branch": "main"
+      },
+      "name": "Psytify",
+      "description": "Fast, native music player for  Linux, Windows, iOS and Android, written in Rust (GPUI).",
+      "url": "https://github.com/psymariux/Psytify",
+      "homepage": null,
+      "language": "Rust",
+      "languages": {
+        "Rust": 5919318,
+        "Kotlin": 992643,
+        "TypeScript": 135308,
+        "Swift": 104149,
+        "Python": 96083,
+        "Shell": 48386,
+        "Inno Setup": 3885,
+        "JavaScript": 1373
+      },
+      "topics": [
+        "android",
+        "archlinux",
+        "audio",
+        "desktop-app",
+        "flac",
+        "gpui",
+        "ios",
+        "linux",
+        "music",
+        "music-player",
+        "rust",
+        "song",
+        "spotify",
+        "void-linux",
+        "window",
+        "windows",
+        "windows-10",
+        "windows-11"
+      ],
+      "stars": 4,
+      "forks": 0,
+      "created": "2026-10-28T23:54:18Z",
+      "updated": "2026-12-14T00:48:13Z",
+      "pushed": "2026-12-29T22:22:18Z",
+      "branch": "main",
+      "size": 10397,
+      "fork": false,
+      "readme": "Psytify is a native music player for the desktop and Android, written in Rust. It is built to stay out of your way: a true-black interface, lossless playback, and a small memory and CPU footprint even while it plays.",
+      "technologies": [
+        "Rust",
+        "Kotlin",
+        "TypeScript",
+        "Swift",
+        "Python",
+        "Shell",
+        "Inno Setup",
+        "JavaScript",
+        "android",
+        "archlinux",
+        "audio",
+        "desktop-app",
+        "flac",
+        "gpui",
+        "ios",
+        "linux",
+        "music",
+        "music-player",
+        "rust",
+        "song",
+        "spotify",
+        "void-linux",
+        "window",
+        "windows"
+      ],
+      "commits": [
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "548bcc7e0cc6cf5d19743874e2626745c3b239f1",
+          "message": "feat!: Meridiana desktop redesign, Spotify library, Kaki logo, press sound; release 1.0.0 (#94)\n\nSee the 1.0.0 section of CHANGELOG.md.",
+          "author": "psymariux",
+          "date": "2026-12-29T22:18:51Z",
+          "url": "https://github.com/psymariux/Psytify/commit/548bcc7e0cc6cf5d19743874e2626745c3b239f1",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "4afdd321399fb6767c5cc5e3dd8e15ffbe866ae6",
+          "message": "feat: new desktop look, DJ requests, song-shaped seek line; release 0.9.0 (#91)\n\nNew desktop look, Chiedi al DJ, a seek line shaped like the song, lower memory use on Linux. See CHANGELOG.md.",
+          "author": "psymariux",
+          "date": "2026-12-24T17:22:07Z",
+          "url": "https://github.com/psymariux/Psytify/commit/4afdd321399fb6767c5cc5e3dd8e15ffbe866ae6",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "1da6fdb2c7ef12c203bdf8600445c60d15d3c580",
+          "message": "chore: release 0.8.9 (#89)",
+          "author": "psymariux",
+          "date": "2026-12-20T22:59:44Z",
+          "url": "https://github.com/psymariux/Psytify/commit/1da6fdb2c7ef12c203bdf8600445c60d15d3c580",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "4d55560c073816778877efc641204d78f43f05c4",
+          "message": "fix: review follow-ups for 0.8.8 (#88)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "author": "psymariux",
+          "date": "2026-12-20T22:38:36Z",
+          "url": "https://github.com/psymariux/Psytify/commit/4d55560c073816778877efc641204d78f43f05c4",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "203318bf6e7c3713cc9305bfac9551c0a6a1d690",
+          "message": "feat: UI overhaul, i18n, share slugs, perf tuning (0.8.8) (#86)",
+          "author": "psymariux",
+          "date": "2026-12-17T11:16:11Z",
+          "url": "https://github.com/psymariux/Psytify/commit/203318bf6e7c3713cc9305bfac9551c0a6a1d690",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "cdfea9592e966c6bd3a2bdc56a75420f6895c933",
+          "message": "feat: queue order, DJ, phone mixes, Connect, share links, collaborative playlists, taste exclusions, Automatico EQ (0.8.7) (#84)\n\nQueue after the current track, DJ waits for its voice, DJ/Wrapped/mixes on the phone, LAN Connect, share site and collaborative playlists with in-app invites, Discord listen-along, taste exclusions, Automatico equaliser, UI polish, genre tiles and quieter idle work. Design decisions D-040 to D-047.",
+          "author": "psymariux",
+          "date": "2026-12-16T13:57:13Z",
+          "url": "https://github.com/psymariux/Psytify/commit/cdfea9592e966c6bd3a2bdc56a75420f6895c933",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "9931d5711ed818e96f24d2d3f7024cf3ddbdee72",
+          "message": "feat: Wrapped story, DJ stage and mixes on the Home (0.8.6) (#82)",
+          "author": "psymariux",
+          "date": "2026-12-14T23:58:57Z",
+          "url": "https://github.com/psymariux/Psytify/commit/9931d5711ed818e96f24d2d3f7024cf3ddbdee72",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "e4dc215ae6fd3ca73ec179c91ae9ae88077fcbcf",
+          "message": "fix: browser sign-in waits for the phone's network to come back (0.8.5) (#81)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "author": "psymariux",
+          "date": "2026-12-14T10:36:50Z",
+          "url": "https://github.com/psymariux/Psytify/commit/e4dc215ae6fd3ca73ec179c91ae9ae88077fcbcf",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "8da898f8e82fc4c094bc97aa27f5916acee1d3bf",
+          "message": "chore: release 0.8.4 (#80)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "author": "psymariux",
+          "date": "2026-12-14T09:50:18Z",
+          "url": "https://github.com/psymariux/Psytify/commit/8da898f8e82fc4c094bc97aa27f5916acee1d3bf",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "473ae6500794f287f23d4f2b56a5f80836d65bcf",
+          "message": "fix: Discord mark on Android, real return page for the browser sign-in (#79)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "author": "psymariux",
+          "date": "2026-12-14T09:18:30Z",
+          "url": "https://github.com/psymariux/Psytify/commit/473ae6500794f287f23d4f2b56a5f80836d65bcf",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "184617206584fa7d4add47b753b7b21381eefd16",
+          "message": "feat: Windows videos, self-installing updates, Search redesign, fewer 429s (0.8.3)\n\nRelease 0.8.3. See CHANGELOG.md.",
+          "author": "psymariux",
+          "date": "2026-12-14T01:37:12Z",
+          "url": "https://github.com/psymariux/Psytify/commit/184617206584fa7d4add47b753b7b21381eefd16",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "7b5d17c3d7d45716c3c7d547e5ce7c90900bbb98",
+          "message": "fix: audio through the sound server, videos, right-click menus, lyrics sync (0.8.2)\n\nRelease 0.8.2.\n\n- Linux audio via PulseAudio/PipeWire default output, plus output latency compensation for synced lyrics and the seek line.\n- Video retry/backoff and pre-warming; external prefetch on hover and right-click track/person quick menus across desktop pages.\n- Taste-ranked new releases with daily lead rotation and offline download eligibility for external-licence tracks.\n- Checks: cargo fmt, clippy, and workspace tests passed in CI; right-click menus and lyrics latency were verified by unit tests and CI only, not visually checked on screen.",
+          "author": "psymariux",
+          "date": "2026-12-14T00:21:03Z",
+          "url": "https://github.com/psymariux/Psytify/commit/7b5d17c3d7d45716c3c7d547e5ce7c90900bbb98",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "65feaa06c0a4d91ce18ad6cd85b65a1d41d62270",
+          "message": "chore: release 0.8.1 (#74)",
+          "author": "psymariux",
+          "date": "2026-12-13T21:20:01Z",
+          "url": "https://github.com/psymariux/Psytify/commit/65feaa06c0a4d91ce18ad6cd85b65a1d41d62270",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "5947bccb8bda3c1c271048911de184cf05d5f6c5",
+          "message": "fix(ui): quiet Now deck, downloads table with the IPA, release tag guard (#73)",
+          "author": "psymariux",
+          "date": "2026-12-13T21:00:50Z",
+          "url": "https://github.com/psymariux/Psytify/commit/5947bccb8bda3c1c271048911de184cf05d5f6c5",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "52e4324f0a82c04fcb79444c8dcadad5b20abb15",
+          "message": "chore: release 0.8.0 (#72)",
+          "author": "psymariux",
+          "date": "2026-12-13T03:42:33Z",
+          "url": "https://github.com/psymariux/Psytify/commit/52e4324f0a82c04fcb79444c8dcadad5b20abb15",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "149c6cebbc0c39ee9d02a7ba745b768304a274e1",
+          "message": "feat(release): Linux tar.gz with install.sh, Windows Setup installer (#71)\n\nCo-authored-by: PsyMariux <psymariux@psypc.homenet.telecomitalia.it>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
+          "author": "psymariux",
+          "date": "2026-12-13T03:19:05Z",
+          "url": "https://github.com/psymariux/Psytify/commit/149c6cebbc0c39ee9d02a7ba745b768304a274e1",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "8ebfe63431bb80ebe5da0f1480216d7acb400f70",
+          "message": "chore: release 0.7.0 (#70)",
+          "author": "psymariux",
+          "date": "2026-12-11T22:45:41Z",
+          "url": "https://github.com/psymariux/Psytify/commit/8ebfe63431bb80ebe5da0f1480216d7acb400f70",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "c161f0ddca7b6300402d42a0660a93dc9afd8efb",
+          "message": "feat(core): real new releases from /v1/releases/new (#69)",
+          "author": "psymariux",
+          "date": "2026-12-11T22:28:24Z",
+          "url": "https://github.com/psymariux/Psytify/commit/c161f0ddca7b6300402d42a0660a93dc9afd8efb",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "117d583da199389b1662163719da28b69050748c",
+          "message": "fix(android): sign-in always reachable from Home and the Profile tab (#68)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-11T22:15:37Z",
+          "url": "https://github.com/psymariux/Psytify/commit/117d583da199389b1662163719da28b69050748c",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "e7444d3f59f7e883523222191b6c52f2e9b18d4e",
+          "message": "fix(ui): hero title on one edge, collage that never spills, real new releases first\n\n- Home hero: the title no longer reaches over the cover; kicker, title,\n  artist and meta share one left edge and long titles step down in size.\n  Page headers step down the same way instead of cutting at two lines.\n- Collage (Riprendi, mixes, playlist header): fixed 2x2 cells pinned in a\n  clipped square. Before, GPUI rounded each half-size cover up a pixel at\n  some widths, so two no longer fit a row and the four stacked over the\n  label and the next shelf once a playlist had four different covers.\n- New releases: the original-date gate stays; among the new ones followed\n  artists come first, then the most played, then popularity when the\n  server sends it, then the newest. With nothing new the hero says\n  «Scelto per te», never «Nuova uscita» (D-029).",
+          "author": "psymariux",
+          "date": "2026-12-11T12:25:28Z",
+          "url": "https://github.com/psymariux/Psytify/commit/e7444d3f59f7e883523222191b6c52f2e9b18d4e",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "b4bbceee1c126ecb6fd6e427f320d06a9c9d2525",
+          "message": "feat: persistent player bar, music video, playlist covers and opening animation (#67)\n\nFinal polish for desktop and Android: persistent bottom player bar with a volume icon, smooth progress, music video in the cover's place and as the full-screen backdrop, new releases from the original release date, verified downloads, custom playlist covers, the Kiku opening animation, Android sign-in and navigation fixes, and the Kiku icon in the Windows executable and the tray.",
+          "author": "psymariux",
+          "date": "2026-12-11T11:42:30Z",
+          "url": "https://github.com/psymariux/Psytify/commit/b4bbceee1c126ecb6fd6e427f320d06a9c9d2525",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "a667865580bc588571043be35030a0b3dadd322d",
+          "message": "feat(ios): first iPhone app with an unsigned IPA build (#66)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-10T23:02:02Z",
+          "url": "https://github.com/psymariux/Psytify/commit/a667865580bc588571043be35030a0b3dadd322d",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "031c7ae4fee9b76426a67784ef3ded6605ebfe48",
+          "message": "chore: release 0.6.0 (#65)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-10T11:23:21Z",
+          "url": "https://github.com/psymariux/Psytify/commit/031c7ae4fee9b76426a67784ef3ded6605ebfe48",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "eb26c4f7606a16b371d231276dad013d01b2b06f",
+          "message": "feat(ui): Moonlit restyle, Kiku logo and a lyrics-first player (#64)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-10T11:13:10Z",
+          "url": "https://github.com/psymariux/Psytify/commit/eb26c4f7606a16b371d231276dad013d01b2b06f",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "4f910b3ccffc0477e85a6d9036098a147494901b",
+          "message": "feat(design): Lucide icons and a one-colour mark on desktop and Android (#63)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-08T11:01:38Z",
+          "url": "https://github.com/psymariux/Psytify/commit/4f910b3ccffc0477e85a6d9036098a147494901b",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "69af37405dbfc7c9abacfbc28fd1d1087865eb13",
+          "message": "chore: narrow the force-push guard (#61)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-08T10:42:45Z",
+          "url": "https://github.com/psymariux/Psytify/commit/69af37405dbfc7c9abacfbc28fd1d1087865eb13",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "a5c671c97ae8e3153fa60fc7185c9b8fb8c3e871",
+          "message": "chore(hooks): narrow the force-push guard (#60)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-08T10:42:05Z",
+          "url": "https://github.com/psymariux/Psytify/commit/a5c671c97ae8e3153fa60fc7185c9b8fb8c3e871",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "86a45a049f63edff56e55b7a61af46f7fc8e30f1",
+          "message": "chore: release 0.5.0 (#58)",
+          "author": "psymariux",
+          "date": "2026-12-08T03:09:11Z",
+          "url": "https://github.com/psymariux/Psytify/commit/86a45a049f63edff56e55b7a61af46f7fc8e30f1",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "1083471f3e488be788a0077cbda8beb474fdeee2",
+          "message": "feat(design): new identity palette and Geist type (restyle phase 1) (#57)",
+          "author": "psymariux",
+          "date": "2026-12-08T02:43:53Z",
+          "url": "https://github.com/psymariux/Psytify/commit/1083471f3e488be788a0077cbda8beb474fdeee2",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "c0157ee6c0e7d16473a74511389f78e93fa002fd",
+          "message": "chore: release 0.4.3 (#52)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-02T01:44:29Z",
+          "url": "https://github.com/psymariux/Psytify/commit/c0157ee6c0e7d16473a74511389f78e93fa002fd",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "bb033d4501684593bc7cf81aabc4516cd30499c3",
+          "message": "chore: release 0.4.2 (#51)",
+          "author": "psymariux",
+          "date": "2026-12-01T23:27:24Z",
+          "url": "https://github.com/psymariux/Psytify/commit/bb033d4501684593bc7cf81aabc4516cd30499c3",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "656e8c74bbe12af92d9f7a8a2947ae1d8cc6a673",
+          "message": "chore: release 0.4.1 (#50)",
+          "author": "psymariux",
+          "date": "2026-12-01T18:59:38Z",
+          "url": "https://github.com/psymariux/Psytify/commit/656e8c74bbe12af92d9f7a8a2947ae1d8cc6a673",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "8128339d8a5ef50a467d105b35b2718dc1451021",
+          "message": "chore: release 0.4.0 (#49)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-01T13:02:03Z",
+          "url": "https://github.com/psymariux/Psytify/commit/8128339d8a5ef50a467d105b35b2718dc1451021",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "57b54c74fb68444288e42ef726dac7ca2ec230aa",
+          "message": "feat: new interface and release 0.3.0 (#48)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-01T03:26:37Z",
+          "url": "https://github.com/psymariux/Psytify/commit/57b54c74fb68444288e42ef726dac7ca2ec230aa",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "4a067b79eccb92519b1f6e3baf5c2cc49f22db63",
+          "message": "feat: playlist import by link, tray, intro and motion, new logo (#47)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-12-01T03:13:37Z",
+          "url": "https://github.com/psymariux/Psytify/commit/4a067b79eccb92519b1f6e3baf5c2cc49f22db63",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "7c7ea16b2be7869618882dc0f0c3218d8fdcc5a5",
+          "message": "feat: Windows parity (Media Foundation video, system media controls, reduced motion) (#44)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-11-29T21:50:55Z",
+          "url": "https://github.com/psymariux/Psytify/commit/7c7ea16b2be7869618882dc0f0c3218d8fdcc5a5",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "3e3c673b8462926f03b919a982abe4f73058f5c0",
+          "message": "release: 0.2.0 (#43)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-11-28T09:42:40Z",
+          "url": "https://github.com/psymariux/Psytify/commit/3e3c673b8462926f03b919a982abe4f73058f5c0",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "9ef1030af30cc3cc696117343611688dfa688b82",
+          "message": "deps: zbus 6 in the core, CodeQL and PR title action pins (#42)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-11-28T09:30:31Z",
+          "url": "https://github.com/psymariux/Psytify/commit/9ef1030af30cc3cc696117343611688dfa688b82",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "5c628e2caaf373ba6521aefb142aead9d07b2ebf",
+          "message": "feat: Kotlin Android app, desktop v2 redesign, Iced retired, English source (#40)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-11-28T08:53:18Z",
+          "url": "https://github.com/psymariux/Psytify/commit/5c628e2caaf373ba6521aefb142aead9d07b2ebf",
+          "branch": "main"
+        },
+        {
+          "kind": "commit",
+          "repository": "Psytify",
+          "sha": "ed9f50b7f6dd34382bc3bfcdab91aa1354b8bcb4",
+          "message": "feat: GPUI desktop, pixel identity, animated icons and dependency updates (#34)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
+          "author": "psymariux",
+          "date": "2026-11-27T02:03:58Z",
+          "url": "https://github.com/psymariux/Psytify/commit/ed9f50b7f6dd34382bc3bfcdab91aa1354b8bcb4",
+          "branch": "main"
+        }
+      ],
+      "pullRequests": [
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 94,
+          "title": "feat!: Meridiana, Spotify library, Kaki logo, press sound (1.0.0)",
+          "state": "merged",
+          "date": "2026-12-29T22:18:52Z",
+          "url": "https://github.com/psymariux/Psytify/pull/94",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 91,
+          "title": "feat: new desktop look, song-shaped seek line, ask the DJ, lighter memory use",
+          "state": "merged",
+          "date": "2026-12-24T17:22:08Z",
+          "url": "https://github.com/psymariux/Psytify/pull/91",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 89,
+          "title": "chore: release 0.8.9",
+          "state": "merged",
+          "date": "2026-12-20T22:59:45Z",
+          "url": "https://github.com/psymariux/Psytify/pull/89",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 85,
+          "title": "chore(share): Worker on its custom domain with the live D1 database",
+          "state": "closed",
+          "date": "2026-12-20T22:38:41Z",
+          "url": "https://github.com/psymariux/Psytify/pull/85",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 88,
+          "title": "fix: review follow-ups for 0.8.8",
+          "state": "merged",
+          "date": "2026-12-20T22:38:37Z",
+          "url": "https://github.com/psymariux/Psytify/pull/88",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 87,
+          "title": "fix: set D1 database ID in share worker config",
+          "state": "closed",
+          "date": "2026-12-17T12:15:11Z",
+          "url": "https://github.com/psymariux/Psytify/pull/87",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 86,
+          "title": "feat: UI overhaul, i18n, share slugs, perf tuning (0.8.8)",
+          "state": "merged",
+          "date": "2026-12-17T11:16:12Z",
+          "url": "https://github.com/psymariux/Psytify/pull/86",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 84,
+          "title": "feat: 0.8.7 — queue order, DJ, phone mixes, Connect, share links and collaborative playlists, taste exclusions, Automatico EQ",
+          "state": "merged",
+          "date": "2026-12-16T13:57:14Z",
+          "url": "https://github.com/psymariux/Psytify/pull/84",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 82,
+          "title": "feat: Wrapped story, DJ stage and mixes on the Home (0.8.6)",
+          "state": "merged",
+          "date": "2026-12-14T23:58:59Z",
+          "url": "https://github.com/psymariux/Psytify/pull/82",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 81,
+          "title": "fix: browser sign-in waits for the phone's network to come back (0.8.5)",
+          "state": "merged",
+          "date": "2026-12-14T10:36:51Z",
+          "url": "https://github.com/psymariux/Psytify/pull/81",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 80,
+          "title": "chore: release 0.8.4",
+          "state": "merged",
+          "date": "2026-12-14T09:50:19Z",
+          "url": "https://github.com/psymariux/Psytify/pull/80",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 79,
+          "title": "fix: Discord mark on Android, real return page for the browser sign-in",
+          "state": "merged",
+          "date": "2026-12-14T09:18:31Z",
+          "url": "https://github.com/psymariux/Psytify/pull/79",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 76,
+          "title": "feat: Windows videos, self-installing updates, Search redesign, fewer 429s (0.8.3)",
+          "state": "merged",
+          "date": "2026-12-14T01:37:13Z",
+          "url": "https://github.com/psymariux/Psytify/pull/76",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 75,
+          "title": "fix: audio through the sound server, videos for every track, faster starts, downloads (0.8.2)",
+          "state": "merged",
+          "date": "2026-12-14T00:21:04Z",
+          "url": "https://github.com/psymariux/Psytify/pull/75",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 74,
+          "title": "chore: release 0.8.1",
+          "state": "merged",
+          "date": "2026-12-13T21:20:02Z",
+          "url": "https://github.com/psymariux/Psytify/pull/74",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 73,
+          "title": "fix(ui): quiet Now deck, downloads table with the IPA, release tag guard",
+          "state": "merged",
+          "date": "2026-12-13T21:00:51Z",
+          "url": "https://github.com/psymariux/Psytify/pull/73",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 72,
+          "title": "chore: release 0.8.0",
+          "state": "merged",
+          "date": "2026-12-13T03:42:34Z",
+          "url": "https://github.com/psymariux/Psytify/pull/72",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 71,
+          "title": "feat(release): Linux tar.gz with install.sh, Windows Setup installer",
+          "state": "merged",
+          "date": "2026-12-13T03:19:06Z",
+          "url": "https://github.com/psymariux/Psytify/pull/71",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 70,
+          "title": "chore: release 0.7.0",
+          "state": "merged",
+          "date": "2026-12-11T22:45:42Z",
+          "url": "https://github.com/psymariux/Psytify/pull/70",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 69,
+          "title": "feat(core): real new releases from /v1/releases/new",
+          "state": "merged",
+          "date": "2026-12-11T22:28:25Z",
+          "url": "https://github.com/psymariux/Psytify/pull/69",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 68,
+          "title": "fix(android): sign-in always reachable from Home and the Profile tab",
+          "state": "merged",
+          "date": "2026-12-11T22:15:38Z",
+          "url": "https://github.com/psymariux/Psytify/pull/68",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 67,
+          "title": "feat: persistent player bar, music video, playlist covers and opening animation",
+          "state": "merged",
+          "date": "2026-12-11T11:42:31Z",
+          "url": "https://github.com/psymariux/Psytify/pull/67",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 66,
+          "title": "feat(ios): first iPhone app with an unsigned IPA build",
+          "state": "merged",
+          "date": "2026-12-10T23:02:02Z",
+          "url": "https://github.com/psymariux/Psytify/pull/66",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 65,
+          "title": "chore: release 0.6.0",
+          "state": "merged",
+          "date": "2026-12-10T11:23:22Z",
+          "url": "https://github.com/psymariux/Psytify/pull/65",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 64,
+          "title": "feat(ui): Moonlit restyle, Kiku logo and a lyrics-first player",
+          "state": "merged",
+          "date": "2026-12-10T11:13:10Z",
+          "url": "https://github.com/psymariux/Psytify/pull/64",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 62,
+          "title": "docs: 1",
+          "state": "closed",
+          "date": "2026-12-08T11:02:27Z",
+          "url": "https://github.com/psymariux/Psytify/pull/62",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 63,
+          "title": "feat(design): Lucide icons and a one-colour mark on desktop and Android",
+          "state": "merged",
+          "date": "2026-12-08T11:01:39Z",
+          "url": "https://github.com/psymariux/Psytify/pull/63",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 61,
+          "title": "chore: narrow the force-push guard",
+          "state": "merged",
+          "date": "2026-12-08T10:42:45Z",
+          "url": "https://github.com/psymariux/Psytify/pull/61",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 60,
+          "title": "chore(hooks): narrow the force-push guard",
+          "state": "merged",
+          "date": "2026-12-08T10:42:06Z",
+          "url": "https://github.com/psymariux/Psytify/pull/60",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 59,
+          "title": "chore(claude): narrow the force-push guard",
+          "state": "closed",
+          "date": "2026-12-08T10:37:01Z",
+          "url": "https://github.com/psymariux/Psytify/pull/59",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 58,
+          "title": "chore: release 0.5.0",
+          "state": "merged",
+          "date": "2026-12-08T03:09:12Z",
+          "url": "https://github.com/psymariux/Psytify/pull/58",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 57,
+          "title": "feat(design): new identity palette and Geist type (restyle phase 1)",
+          "state": "merged",
+          "date": "2026-12-08T02:43:53Z",
+          "url": "https://github.com/psymariux/Psytify/pull/57",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 52,
+          "title": "chore: release 0.4.3",
+          "state": "merged",
+          "date": "2026-12-02T01:44:30Z",
+          "url": "https://github.com/psymariux/Psytify/pull/52",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 51,
+          "title": "chore: release 0.4.2",
+          "state": "merged",
+          "date": "2026-12-01T23:27:25Z",
+          "url": "https://github.com/psymariux/Psytify/pull/51",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 50,
+          "title": "chore: release 0.4.1",
+          "state": "merged",
+          "date": "2026-12-01T18:59:39Z",
+          "url": "https://github.com/psymariux/Psytify/pull/50",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 49,
+          "title": "chore: release 0.4.0",
+          "state": "merged",
+          "date": "2026-12-01T13:02:04Z",
+          "url": "https://github.com/psymariux/Psytify/pull/49",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 48,
+          "title": "feat: new interface and release 0.3.0",
+          "state": "merged",
+          "date": "2026-12-01T03:26:37Z",
+          "url": "https://github.com/psymariux/Psytify/pull/48",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 47,
+          "title": "feat: playlist import by link, tray, intro and motion, new logo",
+          "state": "merged",
+          "date": "2026-12-01T03:13:37Z",
+          "url": "https://github.com/psymariux/Psytify/pull/47",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 44,
+          "title": "feat: Windows parity (Media Foundation video, system media controls, reduced motion)",
+          "state": "merged",
+          "date": "2026-11-29T21:50:56Z",
+          "url": "https://github.com/psymariux/Psytify/pull/44",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 43,
+          "title": "release: 0.2.0",
+          "state": "merged",
+          "date": "2026-11-28T09:42:40Z",
+          "url": "https://github.com/psymariux/Psytify/pull/43",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 42,
+          "title": "deps: zbus 6 in the core, CodeQL and PR title action pins",
+          "state": "merged",
+          "date": "2026-11-28T09:30:31Z",
+          "url": "https://github.com/psymariux/Psytify/pull/42",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 40,
+          "title": "feat: Kotlin Android app, desktop v2 redesign, Iced retired, English source",
+          "state": "merged",
+          "date": "2026-11-28T08:53:18Z",
+          "url": "https://github.com/psymariux/Psytify/pull/40",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Psytify",
+          "number": 34,
+          "title": "feat: GPUI desktop, pixel identity, animated icons and dependency updates",
+          "state": "merged",
+          "date": "2026-11-27T02:03:59Z",
+          "url": "https://github.com/psymariux/Psytify/pull/34",
+          "author": "psymariux"
+        }
+      ],
+      "releases": [
+        {
+          "name": "v1.0.0",
+          "date": "2026-12-29T22:36:40Z",
+          "url": "https://github.com/psymariux/Psytify/releases/tag/v1.0.0"
+        },
+        {
+          "name": "v0.9.0",
+          "date": "2026-12-24T17:38:56Z",
+          "url": "https://github.com/psymariux/Psytify/releases/tag/v0.9.0"
+        },
+        {
+          "name": "v0.8.9",
+          "date": "2026-12-20T23:16:20Z",
+          "url": "https://github.com/psymariux/Psytify/releases/tag/v0.8.9"
+        }
+      ],
+      "openIssues": 5,
+      "activityTruncated": false,
+      "unavailable": []
+    },
+    {
+      "latestCommit": {
+        "kind": "commit",
+        "repository": "Lodatium",
+        "sha": "89a4724626b4f20eefca37742379d95e9b5b79d6",
+        "message": "chore(release): add early-dev auto-setup installers and prerelease tagging",
+        "author": "psymariux",
+        "date": "2026-12-29T20:37:36Z",
+        "url": "https://github.com/psymariux/Lodatium/commit/89a4724626b4f20eefca37742379d95e9b5b79d6",
         "branch": "master"
       },
       "name": "Lodatium",
@@ -148,37 +1084,679 @@
       "homepage": "https://psymariux.github.io/lodatium-book/",
       "language": "Rust",
       "languages": {
-        "Rust": 76090419,
+        "Rust": 76764722,
         "C": 131997,
+        "Shell": 9989,
+        "PowerShell": 5807,
         "Nix": 3036,
         "Dockerfile": 1164,
         "JavaScript": 581,
-        "mcfunction": 59,
-        "Shell": 10
+        "mcfunction": 59
       },
       "topics": [],
       "stars": 1,
       "forks": 0,
       "created": "2026-12-24T16:42:23Z",
       "updated": "2026-12-26T03:45:43Z",
-      "pushed": "2026-12-28T13:16:08Z",
+      "pushed": "2026-12-29T20:37:38Z",
       "branch": "master",
-      "size": 19941,
+      "size": 22395,
       "fork": false,
       "readme": "A Minecraft server written from scratch in Rust.",
       "technologies": [
         "Rust",
         "C",
+        "Shell",
+        "PowerShell",
         "Nix",
         "Dockerfile",
         "JavaScript",
         "mcfunction",
-        "Shell",
         "Tokio",
         "Serde",
         "Reqwest"
       ],
       "commits": [
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "89a4724626b4f20eefca37742379d95e9b5b79d6",
+          "message": "chore(release): add early-dev auto-setup installers and prerelease tagging",
+          "author": "psymariux",
+          "date": "2026-12-29T20:37:36Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/89a4724626b4f20eefca37742379d95e9b5b79d6",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "980ced00b0e826bed77626c1a02199f0d9142fe4",
+          "message": "fix(ci): serialize wasm fixture reads and stabilize bot movement",
+          "author": "psymariux",
+          "date": "2026-12-29T20:37:36Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/980ced00b0e826bed77626c1a02199f0d9142fe4",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "440ad256f58bc980eaffb0643d084fe25a814add",
+          "message": "test(bot): add headless bot parity tests for gameplay and commands",
+          "author": "psymariux",
+          "date": "2026-12-29T19:09:34Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/440ad256f58bc980eaffb0643d084fe25a814add",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "0aff3b59088cf8108b25ef6a406633518138ce2d",
+          "message": "fix: sync container slots, split Java interact_at, and align breath effects",
+          "author": "psymariux",
+          "date": "2026-12-29T18:07:48Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/0aff3b59088cf8108b25ef6a406633518138ce2d",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "23e288e743c6d9380a46e291b347a450a14972d3",
+          "message": "fix: resolve integration conflicts and CI regressions",
+          "author": "psymariux",
+          "date": "2026-12-29T16:22:08Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/23e288e743c6d9380a46e291b347a450a14972d3",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "96175687d4d848b705e577a750871f86b0db2177",
+          "message": "feat(datapack): use dynamic registries in gameplay and item codecs\n\nAdd an atomic-gated runtime registry overlay in lodatium-data with interned\nentries for jukebox_song, instrument, painting_variant, trim_material,\ntrim_pattern, banner_pattern, and enchantment. Publish entries from\nDatapackManager after dynamic registry loading, clearing back to the\nzero-lock fast path when only vanilla entries are present.\n\nResolve runtime entries in item codecs, LoomScreenHandler, command argument\nlookup, JukeboxBlockEntity, GoatHornItem, PaintingEntity, and painting\nplacement, with unit and end-to-end integration tests.",
+          "author": "psymariux",
+          "date": "2026-12-29T08:37:57Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/96175687d4d848b705e577a750871f86b0db2177",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "13347936274abb4befab11df9c7779a4fa7e7dc9",
+          "message": "feat(command): add execute if and unless slots conditionals\n\nSupport shorthand slot ranges, inline SNBT slot_source definitions, and\ndatapack slot_source references for both entity and block targets in\n/execute if|unless slots. Extend slot_source evaluation with a slot range\nlookup callback so slot_range entries specifying slots resolve accurately.",
+          "author": "psymariux",
+          "date": "2026-12-29T07:37:45Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/13347936274abb4befab11df9c7779a4fa7e7dc9",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "bd544da06a9d0ee6718ce858eb1ea2e28085bbfd",
+          "message": "feat(world): evaluate datapack environment attributes and timelines\n\nParse datapack dimension_type environment attributes, biome attribute layers,\nand minecraft:timeline tracks into DatapackSnapshot. Resolve dynamic timeline\ntags on top of static vanilla tags and apply dimension, timeline, and biome\noverrides in World::environment_attributes().",
+          "author": "psymariux",
+          "date": "2026-12-29T06:49:25Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/bd544da06a9d0ee6718ce858eb1ea2e28085bbfd",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "89aa89bc99eb292e7c4e52e9f4ad56e8cd3326ae",
+          "message": "Fix imported chunk biome decoding, palette bit widths, section bounds, and sky light gaps",
+          "author": "psymariux",
+          "date": "2026-12-29T06:10:32Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/89aa89bc99eb292e7c4e52e9f4ad56e8cd3326ae",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "eea8b7d19025f3014abf55e42f8b69f4114d7f48",
+          "message": "Schedule fluid ticks for generated springs and structure fluids",
+          "author": "psymariux",
+          "date": "2026-12-29T05:51:11Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/eea8b7d19025f3014abf55e42f8b69f4114d7f48",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "9567f84b6e68e7100c797fd0c954c37c4245a79c",
+          "message": "Fix spectator gamemode switch pose, abilities, and chunk tickets",
+          "author": "psymariux",
+          "date": "2026-12-29T05:34:57Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/9567f84b6e68e7100c797fd0c954c37c4245a79c",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "e498670e42a233db7a0137e6fbf2dd41d95d90de",
+          "message": "Add missing loot functions, entity_scores condition, and score/storage number providers",
+          "author": "psymariux",
+          "date": "2026-12-29T04:40:57Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/e498670e42a233db7a0137e6fbf2dd41d95d90de",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "3e079db460038eb939ddbeb261f1fb0ee35892df",
+          "message": "Resync scheduled ticks on chunk replacement and validate block placement",
+          "author": "psymariux",
+          "date": "2026-12-29T03:57:51Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/3e079db460038eb939ddbeb261f1fb0ee35892df",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "330c062afd4ba827be2e7fc05dd91e0c1a173d66",
+          "message": "Add block-use and voluntary_exile triggers and evaluate advancement conditions",
+          "author": "psymariux",
+          "date": "2026-12-29T03:36:36Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/330c062afd4ba827be2e7fc05dd91e0c1a173d66",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "0420ebc4e0a6b4e0a3466b7b50a9acde42d7a0f3",
+          "message": "Add item replace from and place template options",
+          "author": "psymariux",
+          "date": "2026-12-29T03:17:17Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/0420ebc4e0a6b4e0a3466b7b50a9acde42d7a0f3",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "490ece3de8266b0846253982ca1b721ed564beb0",
+          "message": "Add status, code of conduct, world size, structure, watchdog, and disk checks",
+          "author": "psymariux",
+          "date": "2026-12-29T02:19:32Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/490ece3de8266b0846253982ca1b721ed564beb0",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "c27e3ba18a83b6eac9b679711bfdbd9f97885fc1",
+          "message": "Add /version, /jfr, and /debug function commands",
+          "author": "psymariux",
+          "date": "2026-12-29T01:39:14Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/c27e3ba18a83b6eac9b679711bfdbd9f97885fc1",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "b6e2e7abf7a83ef0d0d9d251451f2802b1f4c9c4",
+          "message": "Enforce max_command_forks and movement check game rules",
+          "author": "psymariux",
+          "date": "2026-12-29T01:07:30Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/b6e2e7abf7a83ef0d0d9d251451f2802b1f4c9c4",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "308ba6727318eb626d0e8443d45f59fb345e306b",
+          "message": "Add execute store targets and function/items conditionals",
+          "author": "psymariux",
+          "date": "2026-12-29T00:50:53Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/308ba6727318eb626d0e8443d45f59fb345e306b",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "47ef7aaaa8e85c2b513a9607698e17b48e487ae5",
+          "message": "fix: add score and nbt text components and resolve them in commands",
+          "author": "psymariux",
+          "date": "2026-12-28T23:58:40Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/47ef7aaaa8e85c2b513a9607698e17b48e487ae5",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "6113e07a6c2a4758b4f36d99803b98113a98049c",
+          "message": "fix: persist player recipe book state and enforce limited_crafting",
+          "author": "psymariux",
+          "date": "2026-12-28T23:36:22Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/6113e07a6c2a4758b4f36d99803b98113a98049c",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "b5085605f4704db97ff1a5c9c1920cc8493a857a",
+          "message": "fix: use MD5 random sequences and persist data/random_sequences.dat",
+          "author": "psymariux",
+          "date": "2026-12-28T22:25:18Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/b5085605f4704db97ff1a5c9c1920cc8493a857a",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "6cb560b06201f58e6c052da51dae0819557dcc30",
+          "message": "feat: add Source RCON server and command sender",
+          "author": "psymariux",
+          "date": "2026-12-28T21:55:55Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/6cb560b06201f58e6c052da51dae0819557dcc30",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "0b566dff5f90cb41370c8fb37796d7264b86b6a6",
+          "message": "Implement sculk catalyst spreading and fire SculkBloomEvent",
+          "author": "psymariux",
+          "date": "2026-12-28T21:15:53Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/0b566dff5f90cb41370c8fb37796d7264b86b6a6",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "dc4a00a538ec29ea40d71a5f1f369a076d8ce2c0",
+          "message": "Add map water depth shading, majority colors, ceiling pattern, and wider refresh",
+          "author": "psymariux",
+          "date": "2026-12-28T20:49:51Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/dc4a00a538ec29ea40d71a5f1f369a076d8ce2c0",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "28cf86b35c1376f2c6e03db76fa58a85431e5d2a",
+          "message": "Check Bad Omen conditions and fix raid wave cooldown and spawn rings",
+          "author": "psymariux",
+          "date": "2026-12-28T20:42:17Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/28cf86b35c1376f2c6e03db76fa58a85431e5d2a",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "83de339e356c8cc57f95f4385c5768763d78807c",
+          "message": "Apply management API allowlist, status, broadcast range, and pause settings",
+          "author": "psymariux",
+          "date": "2026-12-28T20:13:47Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/83de339e356c8cc57f95f4385c5768763d78807c",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "a16eac3046ee3618fd7c17ca2f2e150e95ca68f1",
+          "message": "Fail summon when a plugin cancels the vehicle and detach refused riders",
+          "author": "psymariux",
+          "date": "2026-12-28T19:48:27Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/a16eac3046ee3618fd7c17ca2f2e150e95ca68f1",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "31c337bb39c27a1d24b172824741c40d82605c74",
+          "message": "Treat aquatic water blocks as water sources in fluid flow",
+          "author": "psymariux",
+          "date": "2026-12-28T19:43:14Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/31c337bb39c27a1d24b172824741c40d82605c74",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "1ad2ad7747696edda6da6d7865199ef55317fdb7",
+          "message": "Send server data and combat packets and enforce chat visibility",
+          "author": "psymariux",
+          "date": "2026-12-28T19:39:38Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/1ad2ad7747696edda6da6d7865199ef55317fdb7",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "448720f4a5981a3fa8c04bf119d609ad66de010c",
+          "message": "Fix experience orb fluid physics, block escape, and single-orb spawns",
+          "author": "psymariux",
+          "date": "2026-12-28T18:40:11Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/448720f4a5981a3fa8c04bf119d609ad66de010c",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "32496b9f4c11a56bee070f734215a15850dc1623",
+          "message": "Apply immediate respawn, reduced debug info, portal, and admin log game rules",
+          "author": "psymariux",
+          "date": "2026-12-28T18:36:13Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/32496b9f4c11a56bee070f734215a15850dc1623",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "900f39e1452f81119f7223b298fbcb2ed251325d",
+          "message": "Drop block experience from player-attributed explosions",
+          "author": "psymariux",
+          "date": "2026-12-28T18:30:41Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/900f39e1452f81119f7223b298fbcb2ed251325d",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "c377751ace69cfe5c7da46859a81b5b0a7618172",
+          "message": "Persist and sync primed TNT block state",
+          "author": "psymariux",
+          "date": "2026-12-28T18:23:47Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/c377751ace69cfe5c7da46859a81b5b0a7618172",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "0e9c91f44edafb32ab1065dcf4a4229b922bf752",
+          "message": "Pick up colliding items inside hopper entity collision",
+          "author": "psymariux",
+          "date": "2026-12-28T18:08:54Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/0e9c91f44edafb32ab1065dcf4a4229b922bf752",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "87c9bfa3669df10c8d711ec128fead3dce6399d1",
+          "message": "fix(entity): apply block_break_speed attribute to player mining speed",
+          "author": "psymariux",
+          "date": "2026-12-28T17:59:13Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/87c9bfa3669df10c8d711ec128fead3dce6399d1",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "3fa464471d767a7e5bf3e56fa8fa0ea25e3e95c5",
+          "message": "fix(block): lift entities when farmland or dirt path turns into dirt",
+          "author": "psymariux",
+          "date": "2026-12-28T17:54:41Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/3fa464471d767a7e5bf3e56fa8fa0ea25e3e95c5",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "3ac552708e4bf7b3cef69e3f80105fe9dc94e5c5",
+          "message": "fix(sound): play missing level-up, give, respawn anchor, and cushion sounds",
+          "author": "psymariux",
+          "date": "2026-12-28T17:41:53Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/3ac552708e4bf7b3cef69e3f80105fe9dc94e5c5",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "c77ccc3f85df61a21476f61435e960c837dd0d60",
+          "message": "fix(block): use rigid rim support for rails, pressure plates, and redstone gates",
+          "author": "psymariux",
+          "date": "2026-12-28T17:26:58Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/c77ccc3f85df61a21476f61435e960c837dd0d60",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "325624722478d680af62ac59dbeab52d5c43d3ff",
+          "message": "fix(entity): track and sync player score for the death screen",
+          "author": "psymariux",
+          "date": "2026-12-28T16:53:02Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/325624722478d680af62ac59dbeab52d5c43d3ff",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "8e99c8cb3441d62812c379d70e4afcb0aa973260",
+          "message": "fix(entity): place or drop a wither rose when killed by a wither",
+          "author": "psymariux",
+          "date": "2026-12-28T16:30:14Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/8e99c8cb3441d62812c379d70e4afcb0aa973260",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "4fc4b1e8da99c2606d30d6bc2a00b8b6aaf0a3e4",
+          "message": "fix(entity): grant water breathing out of water when wearing a turtle helmet",
+          "author": "psymariux",
+          "date": "2026-12-28T16:06:02Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/4fc4b1e8da99c2606d30d6bc2a00b8b6aaf0a3e4",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "92d62a04bada6effc77a23aa4e1e70fc1b2b6aeb",
+          "message": "fix(entity): slow freezing entities with powder snow speed modifier",
+          "author": "psymariux",
+          "date": "2026-12-28T15:59:42Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/92d62a04bada6effc77a23aa4e1e70fc1b2b6aeb",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "0593a33413ef0abb92985ed9e469d1f43ffe4de3",
+          "message": "fix(block): extend scaffolding towers and bridges on placement",
+          "author": "psymariux",
+          "date": "2026-12-28T15:55:17Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/0593a33413ef0abb92985ed9e469d1f43ffe4de3",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "7a443d1208e6bd5b7b38e2b0bfa8c269f9270448",
+          "message": "fix(entity): damage players outside the world border",
+          "author": "psymariux",
+          "date": "2026-12-28T15:14:00Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/7a443d1208e6bd5b7b38e2b0bfa8c269f9270448",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "f06617ae01a9f4f77cb00114d031ccdfc203c9d7",
+          "message": "fix(block): grow huge fungi when bone-mealing nether fungus",
+          "author": "psymariux",
+          "date": "2026-12-28T14:47:58Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/f06617ae01a9f4f77cb00114d031ccdfc203c9d7",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "f8148580f13664598d0de564a4fedf6678eda600",
+          "message": "fix(entity): add shooter movement to thrown and shot projectiles",
+          "author": "psymariux",
+          "date": "2026-12-28T13:47:00Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/f8148580f13664598d0de564a4fedf6678eda600",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "be7b59b417738387ebe8c90ccf933faa7a280062",
+          "message": "fix(entity): let boats pick up nearby mobs",
+          "author": "psymariux",
+          "date": "2026-12-28T06:01:26Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/be7b59b417738387ebe8c90ccf933faa7a280062",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "9265cf612c052232c3c278a5b528c3f47e7df51e",
+          "message": "fix(world): search for a spawn inside respawn_radius on join and respawn",
+          "author": "psymariux",
+          "date": "2026-12-28T03:15:06Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/9265cf612c052232c3c278a5b528c3f47e7df51e",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "0f0d2321c8fdf0ecd5269593dcff8f38c9aa871a",
+          "message": "fix(world): light fires from explosions",
+          "author": "psymariux",
+          "date": "2026-12-28T03:12:01Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/0f0d2321c8fdf0ecd5269593dcff8f38c9aa871a",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "3ddeec2eedb5d969b8d861fdb96a4020b21ff082",
+          "message": "feat(entity): make armor stands interactive, saved, synced and dropping gear",
+          "author": "psymariux",
+          "date": "2026-12-28T05:18:15Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/3ddeec2eedb5d969b8d861fdb96a4020b21ff082",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "2fb353804c91afd7c7dce0e9a88ed75c7574eca6",
+          "message": "feat(world): track and broadcast locator bar waypoints",
+          "author": "psymariux",
+          "date": "2026-12-28T04:35:52Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/2fb353804c91afd7c7dce0e9a88ed75c7574eca6",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "f6efa86f7d9162b21297c51e0e4e5355bc062031",
+          "message": "docs: update PR guidelines to allow automated PRs without tool attribution",
+          "author": "psymariux",
+          "date": "2026-12-28T13:03:12Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/f6efa86f7d9162b21297c51e0e4e5355bc062031",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "75d7fc5e3105ee2607a23df0335bd513e0dabecb",
+          "message": "fix(world): stop saving fishing bobbers and other unsaved entity types",
+          "author": "psymariux",
+          "date": "2026-12-28T03:08:27Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/75d7fc5e3105ee2607a23df0335bd513e0dabecb",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "e3f91082b1f649f5575c3354b05d8b2a7d886ece",
+          "message": "fix(entity): save ender pearls with their thrower and keep their chunks loaded",
+          "author": "psymariux",
+          "date": "2026-12-28T03:08:27Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/e3f91082b1f649f5575c3354b05d8b2a7d886ece",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "e8ac5dc4082324170239bf4a23c0781d8b254b68",
+          "message": "fix(entity): upgrade advancement files from older worlds",
+          "author": "psymariux",
+          "date": "2026-12-28T02:53:24Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/e8ac5dc4082324170239bf4a23c0781d8b254b68",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "8ba0aa8be8b06b6a675e22efc75be403fab67241",
+          "message": "test: find the game data on Android and Windows",
+          "author": "psymariux",
+          "date": "2026-12-28T02:53:24Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/8ba0aa8be8b06b6a675e22efc75be403fab67241",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "d65ab782f0ec03341d4a8f8135220d017dd4f193",
+          "message": "fix(block): check the lock of both halves of a double chest",
+          "author": "psymariux",
+          "date": "2026-12-28T02:53:24Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/d65ab782f0ec03341d4a8f8135220d017dd4f193",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "0728518a629770875f172011c8303251cd8a1f46",
+          "message": "docs: close the reported chunk faults in the roadmap",
+          "author": "psymariux",
+          "date": "2026-12-28T02:47:05Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/0728518a629770875f172011c8303251cd8a1f46",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "f2d118d8c29ab701f277b43d9d669e56ed9e2c27",
+          "message": "refactor(world): remove the unused stronghold search",
+          "author": "psymariux",
+          "date": "2026-12-28T02:47:05Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/f2d118d8c29ab701f277b43d9d669e56ed9e2c27",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "d2745eea0bcb4af507e016bf48b3eb9c213d4e17",
+          "message": "fix(world): skip unloaded chunks in the point of interest queue",
+          "author": "psymariux",
+          "date": "2026-12-28T02:47:04Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/d2745eea0bcb4af507e016bf48b3eb9c213d4e17",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "14cb000ee5ba698e0d11c617e1dc1f542d048580",
+          "message": "fix(world): keep chunk fetches from hanging or replacing a loaded chunk",
+          "author": "psymariux",
+          "date": "2026-12-28T02:47:04Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/14cb000ee5ba698e0d11c617e1dc1f542d048580",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "2a643603c451dff6e6add724ccf636b3317671a0",
+          "message": "fix(command): run typed commands in the tick, in packet order",
+          "author": "psymariux",
+          "date": "2026-12-28T02:01:15Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/2a643603c451dff6e6add724ccf636b3317671a0",
+          "branch": "master"
+        },
+        {
+          "kind": "commit",
+          "repository": "Lodatium",
+          "sha": "86466b6c52de1274adea2019b86a0301d3bef0c3",
+          "message": "fix(entity): keep dead players inactive until they respawn",
+          "author": "psymariux",
+          "date": "2026-12-27T21:54:58Z",
+          "url": "https://github.com/psymariux/Lodatium/commit/86466b6c52de1274adea2019b86a0301d3bef0c3",
+          "branch": "master"
+        },
         {
           "kind": "commit",
           "repository": "Lodatium",
@@ -734,21 +2312,161 @@
         {
           "kind": "pr",
           "repository": "Lodatium",
-          "number": 6,
-          "title": "fix(command): run typed commands in the tick and keep dead players inactive",
-          "state": "open",
-          "date": "2026-12-28T13:18:19Z",
-          "url": "https://github.com/psymariux/Lodatium/pull/6",
+          "number": 47,
+          "title": "Resync scheduled ticks on chunk replacement and validate block placement",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/47",
           "author": "psymariux"
         },
         {
           "kind": "pr",
           "repository": "Lodatium",
-          "number": 5,
-          "title": "fix(block): check double chest locks and upgrade older advancement files",
-          "state": "open",
-          "date": "2026-12-28T13:18:11Z",
-          "url": "https://github.com/psymariux/Lodatium/pull/5",
+          "number": 40,
+          "title": "fix: add score and nbt text components and resolve them in commands",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/40",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 37,
+          "title": "feat: add Source RCON server and command sender",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/37",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 27,
+          "title": "Drop block experience from player-attributed explosions",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/27",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 25,
+          "title": "Pick up colliding items inside hoppers",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/25",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 24,
+          "title": "fix(entity): apply block_break_speed attribute to player mining speed",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/24",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 23,
+          "title": "fix(block): lift entities when farmland or dirt path turns into dirt",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/23",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 22,
+          "title": "fix(sound): play missing level-up, give, respawn anchor, and cushion sounds",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/22",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 21,
+          "title": "fix(block): use rigid rim support for rails, pressure plates, and redstone gates",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/21",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 19,
+          "title": "fix(entity): place or drop a wither rose when killed by a wither",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/19",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 18,
+          "title": "fix(entity): grant water breathing out of water when wearing a turtle helmet",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/18",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 17,
+          "title": "fix(entity): slow freezing entities with powder snow speed modifier",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/17",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 16,
+          "title": "fix(block): extend scaffolding towers and bridges on placement",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/16",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 15,
+          "title": "fix(entity): damage players outside the world border",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/15",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 14,
+          "title": "fix(block): grow huge fungi when bone-mealing nether fungus",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/14",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 13,
+          "title": "fix(entity): add shooter movement to thrown and shot projectiles",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/13",
           "author": "psymariux"
         },
         {
@@ -756,8 +2474,8 @@
           "repository": "Lodatium",
           "number": 12,
           "title": "fix(entity): let boats pick up nearby mobs",
-          "state": "open",
-          "date": "2026-12-28T13:16:22Z",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
           "url": "https://github.com/psymariux/Lodatium/pull/12",
           "author": "psymariux"
         },
@@ -766,8 +2484,8 @@
           "repository": "Lodatium",
           "number": 11,
           "title": "fix(world): search for a spawn inside respawn_radius on join and respawn",
-          "state": "open",
-          "date": "2026-12-28T13:16:20Z",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
           "url": "https://github.com/psymariux/Lodatium/pull/11",
           "author": "psymariux"
         },
@@ -776,8 +2494,8 @@
           "repository": "Lodatium",
           "number": 10,
           "title": "fix(world): light fires from explosions",
-          "state": "open",
-          "date": "2026-12-28T13:16:18Z",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
           "url": "https://github.com/psymariux/Lodatium/pull/10",
           "author": "psymariux"
         },
@@ -786,39 +2504,9 @@
           "repository": "Lodatium",
           "number": 9,
           "title": "feat(entity): make armor stands interactive, saved, synced and dropping gear",
-          "state": "open",
-          "date": "2026-12-28T13:16:16Z",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
           "url": "https://github.com/psymariux/Lodatium/pull/9",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Lodatium",
-          "number": 4,
-          "title": "fix(world): keep chunk loading from hanging or losing blocks",
-          "state": "open",
-          "date": "2026-12-28T13:14:39Z",
-          "url": "https://github.com/psymariux/Lodatium/pull/4",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Lodatium",
-          "number": 3,
-          "title": "test: find the game data on Android and Windows",
-          "state": "open",
-          "date": "2026-12-28T13:11:03Z",
-          "url": "https://github.com/psymariux/Lodatium/pull/3",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Lodatium",
-          "number": 2,
-          "title": "docs: update PR guidelines to allow automated PRs without tool attribution",
-          "state": "open",
-          "date": "2026-12-28T13:07:29Z",
-          "url": "https://github.com/psymariux/Lodatium/pull/2",
           "author": "psymariux"
         },
         {
@@ -826,8 +2514,8 @@
           "repository": "Lodatium",
           "number": 8,
           "title": "feat(world): track and broadcast locator bar waypoints",
-          "state": "open",
-          "date": "2026-12-28T13:04:08Z",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
           "url": "https://github.com/psymariux/Lodatium/pull/8",
           "author": "psymariux"
         },
@@ -836,9 +2524,319 @@
           "repository": "Lodatium",
           "number": 7,
           "title": "fix(entity): save ender pearls with their thrower and skip unsaved entities",
-          "state": "open",
-          "date": "2026-12-28T13:04:06Z",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
           "url": "https://github.com/psymariux/Lodatium/pull/7",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 5,
+          "title": "fix(block): check double chest locks and upgrade older advancement files",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/5",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 4,
+          "title": "fix(world): keep chunk loading from hanging or losing blocks",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/4",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 3,
+          "title": "test: find the game data on Android and Windows",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/3",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 2,
+          "title": "docs: update PR guidelines to allow automated PRs without tool attribution",
+          "state": "merged",
+          "date": "2026-12-29T16:22:13Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/2",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 54,
+          "title": "Use datapack enchantments, songs, instruments, paintings, trims, and banner patterns in gameplay",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/54",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 53,
+          "title": "Add execute if and unless slots conditionals",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/53",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 52,
+          "title": "Evaluate datapack environment attributes, biome layers, and timelines",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/52",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 51,
+          "title": "Fix imported chunk biome decoding, palette bit widths, section bounds, and sky light gaps",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/51",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 50,
+          "title": "Schedule fluid ticks for generated springs and structure fluids",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/50",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 49,
+          "title": "Fix spectator gamemode switch pose, abilities, and chunk tickets",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/49",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 48,
+          "title": "Add missing loot functions, entity_scores condition, and score/storage number providers",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/48",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 46,
+          "title": "Add block-use and voluntary_exile triggers and evaluate advancement conditions",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/46",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 45,
+          "title": "Add item replace from and place template options",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/45",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 44,
+          "title": "Add status, code of conduct, world size, structure, watchdog, and disk checks",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/44",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 43,
+          "title": "Add /version, /jfr, and /debug function commands",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/43",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 42,
+          "title": "Enforce max_command_forks and movement check game rules",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/42",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 41,
+          "title": "Add execute store targets and function/items conditionals",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/41",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 39,
+          "title": "fix: persist player recipe book state and enforce limited_crafting",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/39",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 38,
+          "title": "fix: use MD5 random sequences and persist data/random_sequences.dat",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/38",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 36,
+          "title": "Implement sculk catalyst spreading and SculkBloomEvent",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/36",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 35,
+          "title": "Add map water depth shading, averaged colors, ceiling pattern, and wider refresh",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/35",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 34,
+          "title": "Check Bad Omen conditions and fix raid wave cooldown and spawn rings",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/34",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 33,
+          "title": "Apply allowlist, player hiding, entity broadcast range, and empty pause settings",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/33",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 32,
+          "title": "Fail /summon when a plugin cancels the vehicle",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/32",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 31,
+          "title": "Treat kelp, seagrass, and bubble columns as water sources",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/31",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 30,
+          "title": "Send server data and combat packets and enforce chat visibility",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/30",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 29,
+          "title": "Fix experience orb fluid physics, block escape, and trade or breeding spawns",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/29",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 28,
+          "title": "Apply immediate respawn, reduced debug info, portal, and admin log game rules",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/28",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 26,
+          "title": "Persist and sync primed TNT block state",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/26",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 20,
+          "title": "fix(entity): track and sync player score for the death screen",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/20",
+          "author": "psymariux"
+        },
+        {
+          "kind": "pr",
+          "repository": "Lodatium",
+          "number": 6,
+          "title": "fix(command): run typed commands in the tick and keep dead players inactive",
+          "state": "merged",
+          "date": "2026-12-29T16:22:12Z",
+          "url": "https://github.com/psymariux/Lodatium/pull/6",
           "author": "psymariux"
         },
         {
@@ -853,923 +2851,92 @@
         }
       ],
       "releases": [],
-      "openIssues": 11,
+      "openIssues": 0,
       "activityTruncated": false,
       "unavailable": []
     },
     {
       "latestCommit": {
         "kind": "commit",
-        "repository": "Psytify",
-        "sha": "4afdd321399fb6767c5cc5e3dd8e15ffbe866ae6",
-        "message": "feat: new desktop look, DJ requests, song-shaped seek line; release 0.9.0 (#91)\n\nNew desktop look, Chiedi al DJ, a seek line shaped like the song, lower memory use on Linux. See CHANGELOG.md.",
+        "repository": "psy-portfolio",
+        "sha": "8e3eb1babb08c6a0733e90a1a97f90de07c72dbe",
+        "message": "fix: show the real PsyStream logo in the bar\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01NGFzTAFw31c1ANxmnBgXjJ",
         "author": "psymariux",
-        "date": "2026-12-24T17:22:07Z",
-        "url": "https://github.com/psymariux/Psytify/commit/4afdd321399fb6767c5cc5e3dd8e15ffbe866ae6",
+        "date": "2026-12-28T20:42:56Z",
+        "url": "https://github.com/psymariux/psy-portfolio/commit/8e3eb1babb08c6a0733e90a1a97f90de07c72dbe",
         "branch": "main"
       },
-      "name": "Psytify",
-      "description": "Fast, native music player for  Linux, Windows, iOS and Android, written in Rust (GPUI).",
-      "url": "https://github.com/psymariux/Psytify",
-      "homepage": null,
-      "language": "Rust",
+      "name": "psy-portfolio",
+      "description": null,
+      "url": "https://github.com/psymariux/psy-portfolio",
+      "homepage": "https://psy-portfolio.vercel.app/",
+      "language": "TypeScript",
       "languages": {
-        "Rust": 5919318,
-        "Kotlin": 992643,
-        "TypeScript": 135308,
-        "Swift": 104149,
-        "Python": 96083,
-        "Shell": 48386,
-        "Inno Setup": 3885,
-        "JavaScript": 1373
+        "TypeScript": 270025,
+        "JavaScript": 478
       },
-      "topics": [
-        "android",
-        "archlinux",
-        "audio",
-        "desktop-app",
-        "flac",
-        "gpui",
-        "ios",
-        "linux",
-        "music",
-        "music-player",
-        "rust",
-        "song",
-        "spotify",
-        "void-linux",
-        "window",
-        "windows",
-        "windows-10",
-        "windows-11"
-      ],
-      "stars": 4,
+      "topics": [],
+      "stars": 1,
       "forks": 0,
-      "created": "2026-10-28T23:54:18Z",
-      "updated": "2026-12-14T00:48:13Z",
-      "pushed": "2026-12-28T06:39:30Z",
+      "created": "2026-10-02T12:33:36Z",
+      "updated": "2026-10-04T03:08:55Z",
+      "pushed": "2026-12-28T20:43:12Z",
       "branch": "main",
-      "size": 9303,
+      "size": 6556,
       "fork": false,
-      "readme": "Psytify is a native music player for the desktop and Android, written in Rust. It is built to stay out of your way: a true-black interface, lossless playback, and a small memory and CPU footprint even while it plays.",
+      "readme": "My portfolio: my Minecraft skin jumps off my name, visits the three projects I built and ends up reading your letter.",
       "technologies": [
-        "Rust",
-        "Kotlin",
         "TypeScript",
-        "Swift",
-        "Python",
-        "Shell",
-        "Inno Setup",
         "JavaScript",
-        "android",
-        "archlinux",
-        "audio",
-        "desktop-app",
-        "flac",
-        "gpui",
-        "ios",
-        "linux",
-        "music",
-        "music-player",
-        "rust",
-        "song",
-        "spotify",
-        "void-linux",
-        "window",
-        "windows"
+        "React",
+        "Next.js"
       ],
       "commits": [
         {
           "kind": "commit",
-          "repository": "Psytify",
-          "sha": "4afdd321399fb6767c5cc5e3dd8e15ffbe866ae6",
-          "message": "feat: new desktop look, DJ requests, song-shaped seek line; release 0.9.0 (#91)\n\nNew desktop look, Chiedi al DJ, a seek line shaped like the song, lower memory use on Linux. See CHANGELOG.md.",
+          "repository": "psy-portfolio",
+          "sha": "8e3eb1babb08c6a0733e90a1a97f90de07c72dbe",
+          "message": "fix: show the real PsyStream logo in the bar\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01NGFzTAFw31c1ANxmnBgXjJ",
           "author": "psymariux",
-          "date": "2026-12-24T17:22:07Z",
-          "url": "https://github.com/psymariux/Psytify/commit/4afdd321399fb6767c5cc5e3dd8e15ffbe866ae6",
+          "date": "2026-12-28T20:42:56Z",
+          "url": "https://github.com/psymariux/psy-portfolio/commit/8e3eb1babb08c6a0733e90a1a97f90de07c72dbe",
           "branch": "main"
         },
         {
           "kind": "commit",
-          "repository": "Psytify",
-          "sha": "1da6fdb2c7ef12c203bdf8600445c60d15d3c580",
-          "message": "chore: release 0.8.9 (#89)",
+          "repository": "psy-portfolio",
+          "sha": "ed938aa004d7cdc67f9c5c915b42401ab84d3d80",
+          "message": "feat!: replace the workshop with a site told by the PsyMariux skin\n\nOne page and seven WebGL 2 scenes, without a 3D library: the opening, a fall,\nLodatium, PsyStream, Psytify, the year on GitHub and a letter to write.\nAdds a privacy page, a still version for slow devices and reduced motion,\nand a plain one for browsers without WebGL.\n\nLetters now arrive by email through Resend instead of Discord. Without\nRESEND_API_KEY the finished letter opens in the visitor's own mail program.\n\nBREAKING CHANGE: the workshop, its game and its online worlds are gone.\n/workshop leads to the home page.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01NGFzTAFw31c1ANxmnBgXjJ",
           "author": "psymariux",
-          "date": "2026-12-20T22:59:44Z",
-          "url": "https://github.com/psymariux/Psytify/commit/1da6fdb2c7ef12c203bdf8600445c60d15d3c580",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "4d55560c073816778877efc641204d78f43f05c4",
-          "message": "fix: review follow-ups for 0.8.8 (#88)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
-          "author": "psymariux",
-          "date": "2026-12-20T22:38:36Z",
-          "url": "https://github.com/psymariux/Psytify/commit/4d55560c073816778877efc641204d78f43f05c4",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "203318bf6e7c3713cc9305bfac9551c0a6a1d690",
-          "message": "feat: UI overhaul, i18n, share slugs, perf tuning (0.8.8) (#86)",
-          "author": "psymariux",
-          "date": "2026-12-17T11:16:11Z",
-          "url": "https://github.com/psymariux/Psytify/commit/203318bf6e7c3713cc9305bfac9551c0a6a1d690",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "cdfea9592e966c6bd3a2bdc56a75420f6895c933",
-          "message": "feat: queue order, DJ, phone mixes, Connect, share links, collaborative playlists, taste exclusions, Automatico EQ (0.8.7) (#84)\n\nQueue after the current track, DJ waits for its voice, DJ/Wrapped/mixes on the phone, LAN Connect, share site and collaborative playlists with in-app invites, Discord listen-along, taste exclusions, Automatico equaliser, UI polish, genre tiles and quieter idle work. Design decisions D-040 to D-047.",
-          "author": "psymariux",
-          "date": "2026-12-16T13:57:13Z",
-          "url": "https://github.com/psymariux/Psytify/commit/cdfea9592e966c6bd3a2bdc56a75420f6895c933",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "9931d5711ed818e96f24d2d3f7024cf3ddbdee72",
-          "message": "feat: Wrapped story, DJ stage and mixes on the Home (0.8.6) (#82)",
-          "author": "psymariux",
-          "date": "2026-12-14T23:58:57Z",
-          "url": "https://github.com/psymariux/Psytify/commit/9931d5711ed818e96f24d2d3f7024cf3ddbdee72",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "e4dc215ae6fd3ca73ec179c91ae9ae88077fcbcf",
-          "message": "fix: browser sign-in waits for the phone's network to come back (0.8.5) (#81)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
-          "author": "psymariux",
-          "date": "2026-12-14T10:36:50Z",
-          "url": "https://github.com/psymariux/Psytify/commit/e4dc215ae6fd3ca73ec179c91ae9ae88077fcbcf",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "8da898f8e82fc4c094bc97aa27f5916acee1d3bf",
-          "message": "chore: release 0.8.4 (#80)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
-          "author": "psymariux",
-          "date": "2026-12-14T09:50:18Z",
-          "url": "https://github.com/psymariux/Psytify/commit/8da898f8e82fc4c094bc97aa27f5916acee1d3bf",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "473ae6500794f287f23d4f2b56a5f80836d65bcf",
-          "message": "fix: Discord mark on Android, real return page for the browser sign-in (#79)\n\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
-          "author": "psymariux",
-          "date": "2026-12-14T09:18:30Z",
-          "url": "https://github.com/psymariux/Psytify/commit/473ae6500794f287f23d4f2b56a5f80836d65bcf",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "184617206584fa7d4add47b753b7b21381eefd16",
-          "message": "feat: Windows videos, self-installing updates, Search redesign, fewer 429s (0.8.3)\n\nRelease 0.8.3. See CHANGELOG.md.",
-          "author": "psymariux",
-          "date": "2026-12-14T01:37:12Z",
-          "url": "https://github.com/psymariux/Psytify/commit/184617206584fa7d4add47b753b7b21381eefd16",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "7b5d17c3d7d45716c3c7d547e5ce7c90900bbb98",
-          "message": "fix: audio through the sound server, videos, right-click menus, lyrics sync (0.8.2)\n\nRelease 0.8.2.\n\n- Linux audio via PulseAudio/PipeWire default output, plus output latency compensation for synced lyrics and the seek line.\n- Video retry/backoff and pre-warming; external prefetch on hover and right-click track/person quick menus across desktop pages.\n- Taste-ranked new releases with daily lead rotation and offline download eligibility for external-licence tracks.\n- Checks: cargo fmt, clippy, and workspace tests passed in CI; right-click menus and lyrics latency were verified by unit tests and CI only, not visually checked on screen.",
-          "author": "psymariux",
-          "date": "2026-12-14T00:21:03Z",
-          "url": "https://github.com/psymariux/Psytify/commit/7b5d17c3d7d45716c3c7d547e5ce7c90900bbb98",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "65feaa06c0a4d91ce18ad6cd85b65a1d41d62270",
-          "message": "chore: release 0.8.1 (#74)",
-          "author": "psymariux",
-          "date": "2026-12-13T21:20:01Z",
-          "url": "https://github.com/psymariux/Psytify/commit/65feaa06c0a4d91ce18ad6cd85b65a1d41d62270",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "5947bccb8bda3c1c271048911de184cf05d5f6c5",
-          "message": "fix(ui): quiet Now deck, downloads table with the IPA, release tag guard (#73)",
-          "author": "psymariux",
-          "date": "2026-12-13T21:00:50Z",
-          "url": "https://github.com/psymariux/Psytify/commit/5947bccb8bda3c1c271048911de184cf05d5f6c5",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "52e4324f0a82c04fcb79444c8dcadad5b20abb15",
-          "message": "chore: release 0.8.0 (#72)",
-          "author": "psymariux",
-          "date": "2026-12-13T03:42:33Z",
-          "url": "https://github.com/psymariux/Psytify/commit/52e4324f0a82c04fcb79444c8dcadad5b20abb15",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "149c6cebbc0c39ee9d02a7ba745b768304a274e1",
-          "message": "feat(release): Linux tar.gz with install.sh, Windows Setup installer (#71)\n\nCo-authored-by: PsyMariux <psymariux@psypc.homenet.telecomitalia.it>\nCo-authored-by: Claude Opus 5.5 <noreply@anthropic.com>",
-          "author": "psymariux",
-          "date": "2026-12-13T03:19:05Z",
-          "url": "https://github.com/psymariux/Psytify/commit/149c6cebbc0c39ee9d02a7ba745b768304a274e1",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "8ebfe63431bb80ebe5da0f1480216d7acb400f70",
-          "message": "chore: release 0.7.0 (#70)",
-          "author": "psymariux",
-          "date": "2026-12-11T22:45:41Z",
-          "url": "https://github.com/psymariux/Psytify/commit/8ebfe63431bb80ebe5da0f1480216d7acb400f70",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "c161f0ddca7b6300402d42a0660a93dc9afd8efb",
-          "message": "feat(core): real new releases from /v1/releases/new (#69)",
-          "author": "psymariux",
-          "date": "2026-12-11T22:28:24Z",
-          "url": "https://github.com/psymariux/Psytify/commit/c161f0ddca7b6300402d42a0660a93dc9afd8efb",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "117d583da199389b1662163719da28b69050748c",
-          "message": "fix(android): sign-in always reachable from Home and the Profile tab (#68)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-11T22:15:37Z",
-          "url": "https://github.com/psymariux/Psytify/commit/117d583da199389b1662163719da28b69050748c",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "e7444d3f59f7e883523222191b6c52f2e9b18d4e",
-          "message": "fix(ui): hero title on one edge, collage that never spills, real new releases first\n\n- Home hero: the title no longer reaches over the cover; kicker, title,\n  artist and meta share one left edge and long titles step down in size.\n  Page headers step down the same way instead of cutting at two lines.\n- Collage (Riprendi, mixes, playlist header): fixed 2x2 cells pinned in a\n  clipped square. Before, GPUI rounded each half-size cover up a pixel at\n  some widths, so two no longer fit a row and the four stacked over the\n  label and the next shelf once a playlist had four different covers.\n- New releases: the original-date gate stays; among the new ones followed\n  artists come first, then the most played, then popularity when the\n  server sends it, then the newest. With nothing new the hero says\n  «Scelto per te», never «Nuova uscita» (D-029).",
-          "author": "psymariux",
-          "date": "2026-12-11T12:25:28Z",
-          "url": "https://github.com/psymariux/Psytify/commit/e7444d3f59f7e883523222191b6c52f2e9b18d4e",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "b4bbceee1c126ecb6fd6e427f320d06a9c9d2525",
-          "message": "feat: persistent player bar, music video, playlist covers and opening animation (#67)\n\nFinal polish for desktop and Android: persistent bottom player bar with a volume icon, smooth progress, music video in the cover's place and as the full-screen backdrop, new releases from the original release date, verified downloads, custom playlist covers, the Kiku opening animation, Android sign-in and navigation fixes, and the Kiku icon in the Windows executable and the tray.",
-          "author": "psymariux",
-          "date": "2026-12-11T11:42:30Z",
-          "url": "https://github.com/psymariux/Psytify/commit/b4bbceee1c126ecb6fd6e427f320d06a9c9d2525",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "a667865580bc588571043be35030a0b3dadd322d",
-          "message": "feat(ios): first iPhone app with an unsigned IPA build (#66)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-10T23:02:02Z",
-          "url": "https://github.com/psymariux/Psytify/commit/a667865580bc588571043be35030a0b3dadd322d",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "031c7ae4fee9b76426a67784ef3ded6605ebfe48",
-          "message": "chore: release 0.6.0 (#65)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-10T11:23:21Z",
-          "url": "https://github.com/psymariux/Psytify/commit/031c7ae4fee9b76426a67784ef3ded6605ebfe48",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "eb26c4f7606a16b371d231276dad013d01b2b06f",
-          "message": "feat(ui): Moonlit restyle, Kiku logo and a lyrics-first player (#64)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-10T11:13:10Z",
-          "url": "https://github.com/psymariux/Psytify/commit/eb26c4f7606a16b371d231276dad013d01b2b06f",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "4f910b3ccffc0477e85a6d9036098a147494901b",
-          "message": "feat(design): Lucide icons and a one-colour mark on desktop and Android (#63)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-08T11:01:38Z",
-          "url": "https://github.com/psymariux/Psytify/commit/4f910b3ccffc0477e85a6d9036098a147494901b",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "69af37405dbfc7c9abacfbc28fd1d1087865eb13",
-          "message": "chore: narrow the force-push guard (#61)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-08T10:42:45Z",
-          "url": "https://github.com/psymariux/Psytify/commit/69af37405dbfc7c9abacfbc28fd1d1087865eb13",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "a5c671c97ae8e3153fa60fc7185c9b8fb8c3e871",
-          "message": "chore(hooks): narrow the force-push guard (#60)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-08T10:42:05Z",
-          "url": "https://github.com/psymariux/Psytify/commit/a5c671c97ae8e3153fa60fc7185c9b8fb8c3e871",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "86a45a049f63edff56e55b7a61af46f7fc8e30f1",
-          "message": "chore: release 0.5.0 (#58)",
-          "author": "psymariux",
-          "date": "2026-12-08T03:09:11Z",
-          "url": "https://github.com/psymariux/Psytify/commit/86a45a049f63edff56e55b7a61af46f7fc8e30f1",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "1083471f3e488be788a0077cbda8beb474fdeee2",
-          "message": "feat(design): new identity palette and Geist type (restyle phase 1) (#57)",
-          "author": "psymariux",
-          "date": "2026-12-08T02:43:53Z",
-          "url": "https://github.com/psymariux/Psytify/commit/1083471f3e488be788a0077cbda8beb474fdeee2",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "c0157ee6c0e7d16473a74511389f78e93fa002fd",
-          "message": "chore: release 0.4.3 (#52)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-02T01:44:29Z",
-          "url": "https://github.com/psymariux/Psytify/commit/c0157ee6c0e7d16473a74511389f78e93fa002fd",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "bb033d4501684593bc7cf81aabc4516cd30499c3",
-          "message": "chore: release 0.4.2 (#51)",
-          "author": "psymariux",
-          "date": "2026-12-01T23:27:24Z",
-          "url": "https://github.com/psymariux/Psytify/commit/bb033d4501684593bc7cf81aabc4516cd30499c3",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "656e8c74bbe12af92d9f7a8a2947ae1d8cc6a673",
-          "message": "chore: release 0.4.1 (#50)",
-          "author": "psymariux",
-          "date": "2026-12-01T18:59:38Z",
-          "url": "https://github.com/psymariux/Psytify/commit/656e8c74bbe12af92d9f7a8a2947ae1d8cc6a673",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "8128339d8a5ef50a467d105b35b2718dc1451021",
-          "message": "chore: release 0.4.0 (#49)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-01T13:02:03Z",
-          "url": "https://github.com/psymariux/Psytify/commit/8128339d8a5ef50a467d105b35b2718dc1451021",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "57b54c74fb68444288e42ef726dac7ca2ec230aa",
-          "message": "feat: new interface and release 0.3.0 (#48)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-01T03:26:37Z",
-          "url": "https://github.com/psymariux/Psytify/commit/57b54c74fb68444288e42ef726dac7ca2ec230aa",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "4a067b79eccb92519b1f6e3baf5c2cc49f22db63",
-          "message": "feat: playlist import by link, tray, intro and motion, new logo (#47)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-12-01T03:13:37Z",
-          "url": "https://github.com/psymariux/Psytify/commit/4a067b79eccb92519b1f6e3baf5c2cc49f22db63",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "7c7ea16b2be7869618882dc0f0c3218d8fdcc5a5",
-          "message": "feat: Windows parity (Media Foundation video, system media controls, reduced motion) (#44)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-11-29T21:50:55Z",
-          "url": "https://github.com/psymariux/Psytify/commit/7c7ea16b2be7869618882dc0f0c3218d8fdcc5a5",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "3e3c673b8462926f03b919a982abe4f73058f5c0",
-          "message": "release: 0.2.0 (#43)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-11-28T09:42:40Z",
-          "url": "https://github.com/psymariux/Psytify/commit/3e3c673b8462926f03b919a982abe4f73058f5c0",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "9ef1030af30cc3cc696117343611688dfa688b82",
-          "message": "deps: zbus 6 in the core, CodeQL and PR title action pins (#42)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-11-28T09:30:31Z",
-          "url": "https://github.com/psymariux/Psytify/commit/9ef1030af30cc3cc696117343611688dfa688b82",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "5c628e2caaf373ba6521aefb142aead9d07b2ebf",
-          "message": "feat: Kotlin Android app, desktop v2 redesign, Iced retired, English source (#40)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-11-28T08:53:18Z",
-          "url": "https://github.com/psymariux/Psytify/commit/5c628e2caaf373ba6521aefb142aead9d07b2ebf",
-          "branch": "main"
-        },
-        {
-          "kind": "commit",
-          "repository": "Psytify",
-          "sha": "ed9f50b7f6dd34382bc3bfcdab91aa1354b8bcb4",
-          "message": "feat: GPUI desktop, pixel identity, animated icons and dependency updates (#34)\n\nCo-authored-by: PsyMariux <238106931+psymariux@users.noreply.github.com>",
-          "author": "psymariux",
-          "date": "2026-11-27T02:03:58Z",
-          "url": "https://github.com/psymariux/Psytify/commit/ed9f50b7f6dd34382bc3bfcdab91aa1354b8bcb4",
+          "date": "2026-12-28T20:27:27Z",
+          "url": "https://github.com/psymariux/psy-portfolio/commit/ed938aa004d7cdc67f9c5c915b42401ab84d3d80",
           "branch": "main"
         }
       ],
       "pullRequests": [
         {
           "kind": "pr",
-          "repository": "Psytify",
-          "number": 91,
-          "title": "feat: new desktop look, song-shaped seek line, ask the DJ, lighter memory use",
+          "repository": "psy-portfolio",
+          "number": 8,
+          "title": "fix: show the real PsyStream logo in the bar",
           "state": "merged",
-          "date": "2026-12-24T17:22:08Z",
-          "url": "https://github.com/psymariux/Psytify/pull/91",
+          "date": "2026-12-28T20:43:12Z",
+          "url": "https://github.com/psymariux/psy-portfolio/pull/8",
           "author": "psymariux"
         },
         {
           "kind": "pr",
-          "repository": "Psytify",
-          "number": 89,
-          "title": "chore: release 0.8.9",
+          "repository": "psy-portfolio",
+          "number": 7,
+          "title": "feat!: replace the workshop with a site told by the PsyMariux skin",
           "state": "merged",
-          "date": "2026-12-20T22:59:45Z",
-          "url": "https://github.com/psymariux/Psytify/pull/89",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 85,
-          "title": "chore(share): Worker on its custom domain with the live D1 database",
-          "state": "closed",
-          "date": "2026-12-20T22:38:41Z",
-          "url": "https://github.com/psymariux/Psytify/pull/85",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 88,
-          "title": "fix: review follow-ups for 0.8.8",
-          "state": "merged",
-          "date": "2026-12-20T22:38:37Z",
-          "url": "https://github.com/psymariux/Psytify/pull/88",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 87,
-          "title": "fix: set D1 database ID in share worker config",
-          "state": "closed",
-          "date": "2026-12-17T12:15:11Z",
-          "url": "https://github.com/psymariux/Psytify/pull/87",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 86,
-          "title": "feat: UI overhaul, i18n, share slugs, perf tuning (0.8.8)",
-          "state": "merged",
-          "date": "2026-12-17T11:16:12Z",
-          "url": "https://github.com/psymariux/Psytify/pull/86",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 84,
-          "title": "feat: 0.8.7 — queue order, DJ, phone mixes, Connect, share links and collaborative playlists, taste exclusions, Automatico EQ",
-          "state": "merged",
-          "date": "2026-12-16T13:57:14Z",
-          "url": "https://github.com/psymariux/Psytify/pull/84",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 82,
-          "title": "feat: Wrapped story, DJ stage and mixes on the Home (0.8.6)",
-          "state": "merged",
-          "date": "2026-12-14T23:58:59Z",
-          "url": "https://github.com/psymariux/Psytify/pull/82",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 81,
-          "title": "fix: browser sign-in waits for the phone's network to come back (0.8.5)",
-          "state": "merged",
-          "date": "2026-12-14T10:36:51Z",
-          "url": "https://github.com/psymariux/Psytify/pull/81",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 80,
-          "title": "chore: release 0.8.4",
-          "state": "merged",
-          "date": "2026-12-14T09:50:19Z",
-          "url": "https://github.com/psymariux/Psytify/pull/80",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 79,
-          "title": "fix: Discord mark on Android, real return page for the browser sign-in",
-          "state": "merged",
-          "date": "2026-12-14T09:18:31Z",
-          "url": "https://github.com/psymariux/Psytify/pull/79",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 76,
-          "title": "feat: Windows videos, self-installing updates, Search redesign, fewer 429s (0.8.3)",
-          "state": "merged",
-          "date": "2026-12-14T01:37:13Z",
-          "url": "https://github.com/psymariux/Psytify/pull/76",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 75,
-          "title": "fix: audio through the sound server, videos for every track, faster starts, downloads (0.8.2)",
-          "state": "merged",
-          "date": "2026-12-14T00:21:04Z",
-          "url": "https://github.com/psymariux/Psytify/pull/75",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 74,
-          "title": "chore: release 0.8.1",
-          "state": "merged",
-          "date": "2026-12-13T21:20:02Z",
-          "url": "https://github.com/psymariux/Psytify/pull/74",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 73,
-          "title": "fix(ui): quiet Now deck, downloads table with the IPA, release tag guard",
-          "state": "merged",
-          "date": "2026-12-13T21:00:51Z",
-          "url": "https://github.com/psymariux/Psytify/pull/73",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 72,
-          "title": "chore: release 0.8.0",
-          "state": "merged",
-          "date": "2026-12-13T03:42:34Z",
-          "url": "https://github.com/psymariux/Psytify/pull/72",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 71,
-          "title": "feat(release): Linux tar.gz with install.sh, Windows Setup installer",
-          "state": "merged",
-          "date": "2026-12-13T03:19:06Z",
-          "url": "https://github.com/psymariux/Psytify/pull/71",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 70,
-          "title": "chore: release 0.7.0",
-          "state": "merged",
-          "date": "2026-12-11T22:45:42Z",
-          "url": "https://github.com/psymariux/Psytify/pull/70",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 69,
-          "title": "feat(core): real new releases from /v1/releases/new",
-          "state": "merged",
-          "date": "2026-12-11T22:28:25Z",
-          "url": "https://github.com/psymariux/Psytify/pull/69",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 68,
-          "title": "fix(android): sign-in always reachable from Home and the Profile tab",
-          "state": "merged",
-          "date": "2026-12-11T22:15:38Z",
-          "url": "https://github.com/psymariux/Psytify/pull/68",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 67,
-          "title": "feat: persistent player bar, music video, playlist covers and opening animation",
-          "state": "merged",
-          "date": "2026-12-11T11:42:31Z",
-          "url": "https://github.com/psymariux/Psytify/pull/67",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 66,
-          "title": "feat(ios): first iPhone app with an unsigned IPA build",
-          "state": "merged",
-          "date": "2026-12-10T23:02:02Z",
-          "url": "https://github.com/psymariux/Psytify/pull/66",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 65,
-          "title": "chore: release 0.6.0",
-          "state": "merged",
-          "date": "2026-12-10T11:23:22Z",
-          "url": "https://github.com/psymariux/Psytify/pull/65",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 64,
-          "title": "feat(ui): Moonlit restyle, Kiku logo and a lyrics-first player",
-          "state": "merged",
-          "date": "2026-12-10T11:13:10Z",
-          "url": "https://github.com/psymariux/Psytify/pull/64",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 62,
-          "title": "docs: 1",
-          "state": "closed",
-          "date": "2026-12-08T11:02:27Z",
-          "url": "https://github.com/psymariux/Psytify/pull/62",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 63,
-          "title": "feat(design): Lucide icons and a one-colour mark on desktop and Android",
-          "state": "merged",
-          "date": "2026-12-08T11:01:39Z",
-          "url": "https://github.com/psymariux/Psytify/pull/63",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 61,
-          "title": "chore: narrow the force-push guard",
-          "state": "merged",
-          "date": "2026-12-08T10:42:45Z",
-          "url": "https://github.com/psymariux/Psytify/pull/61",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 60,
-          "title": "chore(hooks): narrow the force-push guard",
-          "state": "merged",
-          "date": "2026-12-08T10:42:06Z",
-          "url": "https://github.com/psymariux/Psytify/pull/60",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 59,
-          "title": "chore(claude): narrow the force-push guard",
-          "state": "closed",
-          "date": "2026-12-08T10:37:01Z",
-          "url": "https://github.com/psymariux/Psytify/pull/59",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 58,
-          "title": "chore: release 0.5.0",
-          "state": "merged",
-          "date": "2026-12-08T03:09:12Z",
-          "url": "https://github.com/psymariux/Psytify/pull/58",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 57,
-          "title": "feat(design): new identity palette and Geist type (restyle phase 1)",
-          "state": "merged",
-          "date": "2026-12-08T02:43:53Z",
-          "url": "https://github.com/psymariux/Psytify/pull/57",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 52,
-          "title": "chore: release 0.4.3",
-          "state": "merged",
-          "date": "2026-12-02T01:44:30Z",
-          "url": "https://github.com/psymariux/Psytify/pull/52",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 51,
-          "title": "chore: release 0.4.2",
-          "state": "merged",
-          "date": "2026-12-01T23:27:25Z",
-          "url": "https://github.com/psymariux/Psytify/pull/51",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 50,
-          "title": "chore: release 0.4.1",
-          "state": "merged",
-          "date": "2026-12-01T18:59:39Z",
-          "url": "https://github.com/psymariux/Psytify/pull/50",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 49,
-          "title": "chore: release 0.4.0",
-          "state": "merged",
-          "date": "2026-12-01T13:02:04Z",
-          "url": "https://github.com/psymariux/Psytify/pull/49",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 48,
-          "title": "feat: new interface and release 0.3.0",
-          "state": "merged",
-          "date": "2026-12-01T03:26:37Z",
-          "url": "https://github.com/psymariux/Psytify/pull/48",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 47,
-          "title": "feat: playlist import by link, tray, intro and motion, new logo",
-          "state": "merged",
-          "date": "2026-12-01T03:13:37Z",
-          "url": "https://github.com/psymariux/Psytify/pull/47",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 44,
-          "title": "feat: Windows parity (Media Foundation video, system media controls, reduced motion)",
-          "state": "merged",
-          "date": "2026-11-29T21:50:56Z",
-          "url": "https://github.com/psymariux/Psytify/pull/44",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 43,
-          "title": "release: 0.2.0",
-          "state": "merged",
-          "date": "2026-11-28T09:42:40Z",
-          "url": "https://github.com/psymariux/Psytify/pull/43",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 42,
-          "title": "deps: zbus 6 in the core, CodeQL and PR title action pins",
-          "state": "merged",
-          "date": "2026-11-28T09:30:31Z",
-          "url": "https://github.com/psymariux/Psytify/pull/42",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 40,
-          "title": "feat: Kotlin Android app, desktop v2 redesign, Iced retired, English source",
-          "state": "merged",
-          "date": "2026-11-28T08:53:18Z",
-          "url": "https://github.com/psymariux/Psytify/pull/40",
-          "author": "psymariux"
-        },
-        {
-          "kind": "pr",
-          "repository": "Psytify",
-          "number": 34,
-          "title": "feat: GPUI desktop, pixel identity, animated icons and dependency updates",
-          "state": "merged",
-          "date": "2026-11-27T02:03:59Z",
-          "url": "https://github.com/psymariux/Psytify/pull/34",
+          "date": "2026-12-28T20:28:47Z",
+          "url": "https://github.com/psymariux/psy-portfolio/pull/7",
           "author": "psymariux"
         }
       ],
-      "releases": [
-        {
-          "name": "v0.9.0",
-          "date": "2026-12-24T17:38:56Z",
-          "url": "https://github.com/psymariux/Psytify/releases/tag/v0.9.0"
-        },
-        {
-          "name": "v0.8.9",
-          "date": "2026-12-20T23:16:20Z",
-          "url": "https://github.com/psymariux/Psytify/releases/tag/v0.8.9"
-        },
-        {
-          "name": "v0.8.8",
-          "date": "2026-12-17T11:16:47Z",
-          "url": "https://github.com/psymariux/Psytify/releases/tag/v0.8.8"
-        }
-      ],
-      "openIssues": 5,
+      "releases": [],
+      "openIssues": 0,
       "activityTruncated": false,
       "unavailable": []
     },
@@ -1905,56 +3072,6 @@
     {
       "latestCommit": {
         "kind": "commit",
-        "repository": "psy-portfolio",
-        "sha": "037d6d52a32101266313466bf7af69c6688dc979",
-        "message": "Merge pull request #6 from psymariux/feat/minecraft-inventory-multiplayer\n\nMinecraft inventory and persistent private eight-player worlds",
-        "author": "psymariux",
-        "date": "2026-10-04T03:08:50Z",
-        "url": "https://github.com/psymariux/psy-portfolio/commit/037d6d52a32101266313466bf7af69c6688dc979",
-        "branch": "main"
-      },
-      "name": "psy-portfolio",
-      "description": null,
-      "url": "https://github.com/psymariux/psy-portfolio",
-      "homepage": "https://psy-portfolio.vercel.app/",
-      "language": "TypeScript",
-      "languages": {
-        "TypeScript": 388304,
-        "Python": 19122,
-        "JavaScript": 4359,
-        "CSS": 1043
-      },
-      "topics": [],
-      "stars": 1,
-      "forks": 0,
-      "created": "2026-10-02T12:33:36Z",
-      "updated": "2026-10-04T03:08:55Z",
-      "pushed": "2026-10-04T03:08:50Z",
-      "branch": "main",
-      "size": 5504,
-      "fork": false,
-      "readme": "My projects and GitHub activity in a Minecraft workshop.",
-      "technologies": [
-        "TypeScript",
-        "Python",
-        "JavaScript",
-        "CSS",
-        "React",
-        "Next.js",
-        "Tailwind CSS",
-        "GSAP",
-        "Three.js"
-      ],
-      "commits": [],
-      "pullRequests": [],
-      "releases": [],
-      "openIssues": 0,
-      "activityTruncated": false,
-      "unavailable": []
-    },
-    {
-      "latestCommit": {
-        "kind": "commit",
         "repository": "vs-notrack",
         "sha": "b107464c01198e3f136e7c8a930af0b20972a9b8",
         "message": "Disable Copilot extensions directly and block built-in reinstall\n\n- Persistent disable via state.vscdb (gear-menu Disable equivalent)\n- --disable-extension flags in launchers/shortcuts\n- Block builtInExtensionsEnabledWithAutoUpdates via product.json override\n- Handle built-in copilot-chat uninstall refusal with clear message\n- Try all CLIs (code, code-insiders, codium), wait for VSCode exit",
@@ -1997,42 +3114,102 @@
   "activity": [
     {
       "kind": "pr",
+      "repository": "Psytify",
+      "number": 94,
+      "title": "feat!: Meridiana, Spotify library, Kaki logo, press sound (1.0.0)",
+      "state": "merged",
+      "date": "2026-12-29T22:18:52Z",
+      "url": "https://github.com/psymariux/Psytify/pull/94",
+      "author": "psymariux"
+    },
+    {
+      "kind": "commit",
+      "repository": "Psytify",
+      "sha": "548bcc7e0cc6cf5d19743874e2626745c3b239f1",
+      "message": "feat!: Meridiana desktop redesign, Spotify library, Kaki logo, press sound; release 1.0.0 (#94)\n\nSee the 1.0.0 section of CHANGELOG.md.",
+      "author": "psymariux",
+      "date": "2026-12-29T22:18:51Z",
+      "url": "https://github.com/psymariux/Psytify/commit/548bcc7e0cc6cf5d19743874e2626745c3b239f1",
+      "branch": "main"
+    },
+    {
+      "kind": "commit",
       "repository": "Lodatium",
-      "number": 6,
-      "title": "fix(command): run typed commands in the tick and keep dead players inactive",
-      "state": "open",
-      "date": "2026-12-28T13:18:19Z",
-      "url": "https://github.com/psymariux/Lodatium/pull/6",
+      "sha": "89a4724626b4f20eefca37742379d95e9b5b79d6",
+      "message": "chore(release): add early-dev auto-setup installers and prerelease tagging",
+      "author": "psymariux",
+      "date": "2026-12-29T20:37:36Z",
+      "url": "https://github.com/psymariux/Lodatium/commit/89a4724626b4f20eefca37742379d95e9b5b79d6",
+      "branch": "master"
+    },
+    {
+      "kind": "commit",
+      "repository": "Lodatium",
+      "sha": "980ced00b0e826bed77626c1a02199f0d9142fe4",
+      "message": "fix(ci): serialize wasm fixture reads and stabilize bot movement",
+      "author": "psymariux",
+      "date": "2026-12-29T20:37:36Z",
+      "url": "https://github.com/psymariux/Lodatium/commit/980ced00b0e826bed77626c1a02199f0d9142fe4",
+      "branch": "master"
+    },
+    {
+      "kind": "commit",
+      "repository": "Lodatium",
+      "sha": "440ad256f58bc980eaffb0643d084fe25a814add",
+      "message": "test(bot): add headless bot parity tests for gameplay and commands",
+      "author": "psymariux",
+      "date": "2026-12-29T19:09:34Z",
+      "url": "https://github.com/psymariux/Lodatium/commit/440ad256f58bc980eaffb0643d084fe25a814add",
+      "branch": "master"
+    },
+    {
+      "kind": "commit",
+      "repository": "Lodatium",
+      "sha": "0aff3b59088cf8108b25ef6a406633518138ce2d",
+      "message": "fix: sync container slots, split Java interact_at, and align breath effects",
+      "author": "psymariux",
+      "date": "2026-12-29T18:07:48Z",
+      "url": "https://github.com/psymariux/Lodatium/commit/0aff3b59088cf8108b25ef6a406633518138ce2d",
+      "branch": "master"
+    },
+    {
+      "kind": "pr",
+      "repository": "Lodatium",
+      "number": 37,
+      "title": "feat: add Source RCON server and command sender",
+      "state": "merged",
+      "date": "2026-12-29T16:22:13Z",
+      "url": "https://github.com/psymariux/Lodatium/pull/37",
       "author": "psymariux"
     },
     {
       "kind": "pr",
       "repository": "Lodatium",
-      "number": 5,
-      "title": "fix(block): check double chest locks and upgrade older advancement files",
-      "state": "open",
-      "date": "2026-12-28T13:18:11Z",
-      "url": "https://github.com/psymariux/Lodatium/pull/5",
+      "number": 16,
+      "title": "fix(block): extend scaffolding towers and bridges on placement",
+      "state": "merged",
+      "date": "2026-12-29T16:22:13Z",
+      "url": "https://github.com/psymariux/Lodatium/pull/16",
       "author": "psymariux"
     },
     {
       "kind": "pr",
       "repository": "Lodatium",
-      "number": 12,
-      "title": "fix(entity): let boats pick up nearby mobs",
-      "state": "open",
-      "date": "2026-12-28T13:16:22Z",
-      "url": "https://github.com/psymariux/Lodatium/pull/12",
+      "number": 15,
+      "title": "fix(entity): damage players outside the world border",
+      "state": "merged",
+      "date": "2026-12-29T16:22:13Z",
+      "url": "https://github.com/psymariux/Lodatium/pull/15",
       "author": "psymariux"
     },
     {
       "kind": "pr",
       "repository": "Lodatium",
-      "number": 11,
-      "title": "fix(world): search for a spawn inside respawn_radius on join and respawn",
-      "state": "open",
-      "date": "2026-12-28T13:16:20Z",
-      "url": "https://github.com/psymariux/Lodatium/pull/11",
+      "number": 13,
+      "title": "fix(entity): add shooter movement to thrown and shot projectiles",
+      "state": "merged",
+      "date": "2026-12-29T16:22:13Z",
+      "url": "https://github.com/psymariux/Lodatium/pull/13",
       "author": "psymariux"
     },
     {
@@ -2040,8 +3217,8 @@
       "repository": "Lodatium",
       "number": 10,
       "title": "fix(world): light fires from explosions",
-      "state": "open",
-      "date": "2026-12-28T13:16:18Z",
+      "state": "merged",
+      "date": "2026-12-29T16:22:13Z",
       "url": "https://github.com/psymariux/Lodatium/pull/10",
       "author": "psymariux"
     },
@@ -2050,39 +3227,9 @@
       "repository": "Lodatium",
       "number": 9,
       "title": "feat(entity): make armor stands interactive, saved, synced and dropping gear",
-      "state": "open",
-      "date": "2026-12-28T13:16:16Z",
+      "state": "merged",
+      "date": "2026-12-29T16:22:13Z",
       "url": "https://github.com/psymariux/Lodatium/pull/9",
-      "author": "psymariux"
-    },
-    {
-      "kind": "pr",
-      "repository": "Lodatium",
-      "number": 4,
-      "title": "fix(world): keep chunk loading from hanging or losing blocks",
-      "state": "open",
-      "date": "2026-12-28T13:14:39Z",
-      "url": "https://github.com/psymariux/Lodatium/pull/4",
-      "author": "psymariux"
-    },
-    {
-      "kind": "pr",
-      "repository": "Lodatium",
-      "number": 3,
-      "title": "test: find the game data on Android and Windows",
-      "state": "open",
-      "date": "2026-12-28T13:11:03Z",
-      "url": "https://github.com/psymariux/Lodatium/pull/3",
-      "author": "psymariux"
-    },
-    {
-      "kind": "pr",
-      "repository": "Lodatium",
-      "number": 2,
-      "title": "docs: update PR guidelines to allow automated PRs without tool attribution",
-      "state": "open",
-      "date": "2026-12-28T13:07:29Z",
-      "url": "https://github.com/psymariux/Lodatium/pull/2",
       "author": "psymariux"
     },
     {
@@ -2090,8 +3237,8 @@
       "repository": "Lodatium",
       "number": 8,
       "title": "feat(world): track and broadcast locator bar waypoints",
-      "state": "open",
-      "date": "2026-12-28T13:04:08Z",
+      "state": "merged",
+      "date": "2026-12-29T16:22:13Z",
       "url": "https://github.com/psymariux/Lodatium/pull/8",
       "author": "psymariux"
     },
@@ -2100,20 +3247,50 @@
       "repository": "Lodatium",
       "number": 7,
       "title": "fix(entity): save ender pearls with their thrower and skip unsaved entities",
-      "state": "open",
-      "date": "2026-12-28T13:04:06Z",
+      "state": "merged",
+      "date": "2026-12-29T16:22:13Z",
       "url": "https://github.com/psymariux/Lodatium/pull/7",
       "author": "psymariux"
     },
     {
       "kind": "pr",
-      "repository": "Lodatium",
-      "number": 1,
-      "title": "perf(data): load the largest tables from binary files",
+      "repository": "psy-portfolio",
+      "number": 8,
+      "title": "fix: show the real PsyStream logo in the bar",
       "state": "merged",
-      "date": "2026-12-27T21:17:08Z",
-      "url": "https://github.com/psymariux/Lodatium/pull/1",
+      "date": "2026-12-28T20:43:12Z",
+      "url": "https://github.com/psymariux/psy-portfolio/pull/8",
       "author": "psymariux"
+    },
+    {
+      "kind": "commit",
+      "repository": "psy-portfolio",
+      "sha": "8e3eb1babb08c6a0733e90a1a97f90de07c72dbe",
+      "message": "fix: show the real PsyStream logo in the bar\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01NGFzTAFw31c1ANxmnBgXjJ",
+      "author": "psymariux",
+      "date": "2026-12-28T20:42:56Z",
+      "url": "https://github.com/psymariux/psy-portfolio/commit/8e3eb1babb08c6a0733e90a1a97f90de07c72dbe",
+      "branch": "main"
+    },
+    {
+      "kind": "pr",
+      "repository": "psy-portfolio",
+      "number": 7,
+      "title": "feat!: replace the workshop with a site told by the PsyMariux skin",
+      "state": "merged",
+      "date": "2026-12-28T20:28:47Z",
+      "url": "https://github.com/psymariux/psy-portfolio/pull/7",
+      "author": "psymariux"
+    },
+    {
+      "kind": "commit",
+      "repository": "psy-portfolio",
+      "sha": "ed938aa004d7cdc67f9c5c915b42401ab84d3d80",
+      "message": "feat!: replace the workshop with a site told by the PsyMariux skin\n\nOne page and seven WebGL 2 scenes, without a 3D library: the opening, a fall,\nLodatium, PsyStream, Psytify, the year on GitHub and a letter to write.\nAdds a privacy page, a still version for slow devices and reduced motion,\nand a plain one for browsers without WebGL.\n\nLetters now arrive by email through Resend instead of Discord. Without\nRESEND_API_KEY the finished letter opens in the visitor's own mail program.\n\nBREAKING CHANGE: the workshop, its game and its online worlds are gone.\n/workshop leads to the home page.\n\nCo-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>\nClaude-Session: https://claude.ai/code/session_01NGFzTAFw31c1ANxmnBgXjJ",
+      "author": "psymariux",
+      "date": "2026-12-28T20:27:27Z",
+      "url": "https://github.com/psymariux/psy-portfolio/commit/ed938aa004d7cdc67f9c5c915b42401ab84d3d80",
+      "branch": "main"
     },
     {
       "kind": "commit",
@@ -2284,26 +3461,6 @@
       "date": "2026-12-17T11:16:11Z",
       "url": "https://github.com/psymariux/Psytify/commit/203318bf6e7c3713cc9305bfac9551c0a6a1d690",
       "branch": "main"
-    },
-    {
-      "kind": "pr",
-      "repository": "Psytify",
-      "number": 84,
-      "title": "feat: 0.8.7 — queue order, DJ, phone mixes, Connect, share links and collaborative playlists, taste exclusions, Automatico EQ",
-      "state": "merged",
-      "date": "2026-12-16T13:57:14Z",
-      "url": "https://github.com/psymariux/Psytify/pull/84",
-      "author": "psymariux"
-    },
-    {
-      "kind": "commit",
-      "repository": "Psytify",
-      "sha": "cdfea9592e966c6bd3a2bdc56a75420f6895c933",
-      "message": "feat: queue order, DJ, phone mixes, Connect, share links, collaborative playlists, taste exclusions, Automatico EQ (0.8.7) (#84)\n\nQueue after the current track, DJ waits for its voice, DJ/Wrapped/mixes on the phone, LAN Connect, share site and collaborative playlists with in-app invites, Discord listen-along, taste exclusions, Automatico equaliser, UI polish, genre tiles and quieter idle work. Design decisions D-040 to D-047.",
-      "author": "psymariux",
-      "date": "2026-12-16T13:57:13Z",
-      "url": "https://github.com/psymariux/Psytify/commit/cdfea9592e966c6bd3a2bdc56a75420f6895c933",
-      "branch": "main"
     }
   ],
   "stats": {
@@ -2311,7 +3468,7 @@
     "languages": [
       {
         "name": "Rust",
-        "bytes": 91099854
+        "bytes": 91774157
       },
       {
         "name": "Vue",
@@ -2319,7 +3476,7 @@
       },
       {
         "name": "TypeScript",
-        "bytes": 2513230
+        "bytes": 2394951
       },
       {
         "name": "Kotlin",
@@ -2335,11 +3492,11 @@
       },
       {
         "name": "JavaScript",
-        "bytes": 195204
+        "bytes": 191323
       },
       {
         "name": "Python",
-        "bytes": 190163
+        "bytes": 171041
       },
       {
         "name": "Swift",
@@ -2347,7 +3504,7 @@
       },
       {
         "name": "Shell",
-        "bytes": 72485
+        "bytes": 82464
       },
       {
         "name": "SCSS",
@@ -2355,15 +3512,15 @@
       },
       {
         "name": "CSS",
-        "bytes": 53882
+        "bytes": 52839
+      },
+      {
+        "name": "PowerShell",
+        "bytes": 24634
       },
       {
         "name": "Java",
         "bytes": 24555
-      },
-      {
-        "name": "PowerShell",
-        "bytes": 18827
       },
       {
         "name": "PLpgSQL",
@@ -2403,12 +3560,13 @@
       }
     ],
     "recentlyActive": [
-      "Lodatium",
       "Psytify",
+      "Lodatium",
+      "psy-portfolio",
       "lodatium-book"
     ]
   },
-  "fetchedAt": "2026-12-28T13:20:22.631Z",
+  "fetchedAt": "2026-12-29T22:37:11.668Z",
   "status": "live",
   "warnings": [],
   "profile": {

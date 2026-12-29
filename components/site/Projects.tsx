@@ -26,7 +26,7 @@ export default function Projects({ release }: { release: { name: string; url: st
     </div></section>
     <section className="chapter psytify" id="psytify" aria-labelledby="psytify-title"><div className="view" data-view>
       <h2 id="psytify-title">Psytify</h2><div className="title" data-box="title" aria-hidden="true" />
-      <Plate beat="0.36 1.03" catchy="Not a browser wearing headphones." lead="A real music player for Linux, Windows and Android. Rust talks straight to the graphics card, and up to eight friends can share one queue."
+      <Plate beat="0.36 1.03" catchy="Not a browser wearing headphones." lead="A real music player for Linux, Windows and Android. On the desktop your albums are records on a table, your Spotify playlists come along, and up to eight friends share one queue."
         made="Rust and GPUI on the desktop, Kotlin and Jetpack Compose on Android."
         links={<>{release && <a className="button" href={release.url}>Download {release.name.replace(/^Psytify\s*/i, "")}</a>}<a className="button" data-line href="https://github.com/psymariux/Psytify">Source</a></>} />
     </div></section>
